@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "model": "facebook/seamless-m4t-v2-large (2.3B, End-to-End S2ST, FP16)",
+    "stretch": "librosa phase-vocoder pitch-preserving (1.00/1.10/1.15x)"
+  },
+  "talks": {
+    "zh2en-05-law": {
+      "duration_s": 277.6,
+      "blind_cap_s": 90.0,
+      "s2st_latency_mean_ms": 840.6,
+      "s2st_latency_p95_ms": 1027.8,
+      "OpenLoop-FIFO": {
+        "num_segments": 125,
+        "first_audio_s": 1.78,
+        "mean_end_offset_s": 3.33,
+        "p95_end_offset_s": 5.95,
+        "final_end_offset_s": 2.63,
+        "drift_slope_s_per_min": -0.25,
+        "per_min_end_offset_s": {
+          "1m": 4.47,
+          "2m": 3.14,
+          "3m": 2.43,
+          "4m": 3.68,
+          "5m": 2.92
+        },
+        "gap_s_per_100_chars": 0.754,
+        "stall_count": 28,
+        "stall_rate": 0.224,
+        "bleu": 10.05,
+        "chrf": 33.64,
+        "speed_dist": {
+          "1.00x": 125,
+          "1.10x": 0,
+          "1.15x": 0
+        },
+        "flicker_total": 77,
+        "flicker_leaks": 77,
+        "causal_violations": 0
+      },
+      "FixedRule-1.15x": {
+        "num_segments": 125,
+        "first_audio_s": 25.85,
+        "mean_end_offset_s": 6.87,
+        "p95_end_offset_s": 23.92,
+        "final_end_offset_s": 2.42,
+        "drift_slope_s_per_min": -4.2,
+        "per_min_end_offset_s": {
+          "1m": 19.32,
+          "2m": 5.72,
+          "3m": 2.67,
+          "4m": 3.26,
+          "5m": 2.72
+        },
+        "gap_s_per_100_chars": 0.723,
+        "stall_count": 30,
+        "stall_rate": 0.24,
+        "bleu": 12.97,
+        "chrf": 39.18,
+        "speed_dist": {
+          "1.00x": 0,
+          "1.10x": 0,
+          "1.15x": 125
+        },
+        "causal_violations": 0
+      },
+      "DuplexBridge": {
+        "num_segments": 125,
+        "first_audio_s": 1.78,
+        "mean_end_offset_s": 2.61,
+        "p95_end_offset_s": 4.42,
+        "final_end_offset_s": 2.63,
+        "drift_slope_s_per_min": -0.09,
+        "per_min_end_offset_s": {
+          "1m": 2.95,
+          "2m": 2.71,
+          "3m": 2.21,
+          "4m": 2.75,
+          "5m": 2.34
+        },
+        "gap_s_per_100_chars": 1.042,
+        "stall_count": 44,
+        "stall_rate": 0.352,
+        "bleu": 10.85,
+        "chrf": 33.95,
+        "speed_dist": {
+          "1.00x": 100,
+          "1.10x": 14,
+          "1.15x": 11
+        },
+        "flicker_total": 77,
+        "flicker_suppressed": 29,
+        "flicker_leaks": 48,
+        "stale_writes_dropped": 48,
+        "bp_level_transitions": 26,
+        "causal_violations": 0
+      }
+    },
+    "zh2en-01-tech": {
+      "duration_s": 322.3,
+      "blind_cap_s": 150.0,
+      "s2st_latency_mean_ms": 880.3,
+      "s2st_latency_p95_ms": 1153.9,
+      "OpenLoop-FIFO": {
+        "num_segments": 111,
+        "first_audio_s": 1.5,
+        "mean_end_offset_s": 3.65,
+        "p95_end_offset_s": 6.51,
+        "final_end_offset_s": 5.49,
+        "drift_slope_s_per_min": 0.44,
+        "per_min_end_offset_s": {
+          "1m": 2.49,
+          "2m": 3.97,
+          "3m": 3.0,
+          "4m": 4.0,
+          "5m": 4.77,
+          "6m": 5.18
+        },
+        "gap_s_per_100_chars": 2.318,
+        "stall_count": 39,
+        "stall_rate": 0.351,
+        "bleu": 8.35,
+        "chrf": 33.55,
+        "speed_dist": {
+          "1.00x": 111,
+          "1.10x": 0,
+          "1.15x": 0
+        },
+        "flicker_total": 68,
+        "flicker_leaks": 67,
+        "causal_violations": 0
+      },
+      "FixedRule-1.15x": {
+        "num_segments": 111,
+        "first_audio_s": 1.51,
+        "mean_end_offset_s": 3.36,
+        "p95_end_offset_s": 5.48,
+        "final_end_offset_s": 5.73,
+        "drift_slope_s_per_min": 0.31,
+        "per_min_end_offset_s": {
+          "1m": 2.57,
+          "2m": 3.44,
+          "3m": 3.36,
+          "4m": 3.2,
+          "5m": 4.04,
+          "6m": 4.81
+        },
+        "gap_s_per_100_chars": 2.7,
+        "stall_count": 49,
+        "stall_rate": 0.441,
+        "bleu": 13.58,
+        "chrf": 40.83,
+        "speed_dist": {
+          "1.00x": 0,
+          "1.10x": 0,
+          "1.15x": 111
+        },
+        "causal_violations": 0
+      },
+      "DuplexBridge": {
+        "num_segments": 111,
+        "first_audio_s": 1.5,
+        "mean_end_offset_s": 2.51,
+        "p95_end_offset_s": 5.93,
+        "final_end_offset_s": 2.4,
+        "drift_slope_s_per_min": 0.11,
+        "per_min_end_offset_s": {
+          "1m": 1.81,
+          "2m": 3.53,
+          "3m": 2.02,
+          "4m": 2.46,
+          "5m": 3.05,
+          "6m": 2.36
+        },
+        "gap_s_per_100_chars": 3.689,
+        "stall_count": 58,
+        "stall_rate": 0.523,
+        "bleu": 9.63,
+        "chrf": 30.04,
+        "speed_dist": {
+          "1.00x": 90,
+          "1.10x": 9,
+          "1.15x": 12
+        },
+        "flicker_total": 68,
+        "flicker_suppressed": 9,
+        "flicker_leaks": 59,
+        "stale_writes_dropped": 59,
+        "bp_level_transitions": 22,
+        "causal_violations": 0
+      }
+    }
+  }
+}

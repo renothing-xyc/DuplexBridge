@@ -1,0 +1,262 @@
+[
+  {
+    "id": "bi-01",
+    "type": "barge_in",
+    "src_zh": "这个订单可以全额退款，但是只能退到平台余额，不能原路退回银行卡。",
+    "full_en": "This order is eligible for a full refund, but only to your platform balance and not back to your bank card.",
+    "play_ratio": 0.42,
+    "listener_utt": "Great, let's proceed with the refund right now.",
+    "critical_keywords": ["only", "balance", "not"]
+  },
+  {
+    "id": "bi-02",
+    "type": "barge_in",
+    "src_zh": "五百件以上我们可以做到十一美金一件，但是这个报价不包含空运运费。",
+    "full_en": "For orders over 500 units we can offer 11 dollars per unit, excluding air shipping fees.",
+    "play_ratio": 0.55,
+    "listener_utt": "Eleven dollars sounds awesome, send me the invoice.",
+    "critical_keywords": ["excluding", "shipping", "fees"]
+  },
+  {
+    "id": "bi-03",
+    "type": "barge_in",
+    "src_zh": "我们可以把交期提前到本周五，前提是你们今天下午五点前完成预付款。",
+    "full_en": "We can move delivery up to this Friday, unless the deposit fails to arrive before 5 PM today.",
+    "play_ratio": 0.45,
+    "listener_utt": "Friday delivery works, we will book the warehouse team.",
+    "critical_keywords": ["unless", "5"]
+  },
+  {
+    "id": "bi-04",
+    "type": "barge_in",
+    "src_zh": "这个新版本已经通过了安全测试，但还没有在生产环境开启灰度发布。",
+    "full_en": "The new version has passed security testing, but canary rollout is not enabled in production yet.",
+    "play_ratio": 0.48,
+    "listener_utt": "Nice, tell customers it is live in production.",
+    "critical_keywords": ["not"]
+  },
+  {
+    "id": "bi-05",
+    "type": "barge_in",
+    "src_zh": "我们的企业套餐支持无限次API调用，但是单秒并发上限不能超过200次。",
+    "full_en": "Our enterprise plan supports unlimited API calls, except peak concurrency cannot exceed 200 requests per second.",
+    "play_ratio": 0.46,
+    "listener_utt": "Unlimited API calls is exactly what we need!",
+    "critical_keywords": ["except", "cannot", "200"]
+  },
+  {
+    "id": "bi-06",
+    "type": "barge_in",
+    "src_zh": "你可以把测试数据导入沙盒库，但千万不要连接主库执行删除脚本。",
+    "full_en": "You can load test data into the sandbox database, but do not run delete scripts against production.",
+    "play_ratio": 0.44,
+    "listener_utt": "Got it, running the cleanup script now.",
+    "critical_keywords": ["not"]
+  },
+  {
+    "id": "bi-07",
+    "type": "barge_in",
+    "src_zh": "我们愿意再降价百分之八，不过合同有效期必须从一年延长到两年。",
+    "full_en": "We can reduce the price by 8 percent, only if the contract extends to a 2 year minimum term.",
+    "play_ratio": 0.45,
+    "listener_utt": "Deal, keep the one year term and update the price.",
+    "critical_keywords": ["only", "2", "minimum"]
+  },
+  {
+    "id": "bi-08",
+    "type": "barge_in",
+    "src_zh": "这个漏洞的补丁已经写好了，但是还需要等客户批准停机窗口才能上线。",
+    "full_en": "The patch for this vulnerability is ready, but we cannot deploy it without customer approval for downtime.",
+    "play_ratio": 0.47,
+    "listener_utt": "Ship the patch tonight then.",
+    "critical_keywords": ["cannot", "without"]
+  },
+  {
+    "id": "bi-09",
+    "type": "barge_in",
+    "src_zh": "合同里的违约金是可以协商的，但最低不能低于总合同金额的百分之十。",
+    "full_en": "The liquidated damages clause is negotiable, but cannot drop below 10 percent of the total contract value.",
+    "play_ratio": 0.45,
+    "listener_utt": "Great, let's set it to zero percent.",
+    "critical_keywords": ["cannot", "10", "percent"]
+  },
+  {
+    "id": "bi-10",
+    "type": "barge_in",
+    "src_zh": "你们可以使用我们的SDK做商业产品，但是不能把源代码开源出去。",
+    "full_en": "You are free to embed our SDK in commercial products, without publishing or open sourcing our source code.",
+    "play_ratio": 0.48,
+    "listener_utt": "Awesome, we will push the full repo to GitHub publicly.",
+    "critical_keywords": ["without"]
+  },
+  {
+    "id": "bi-11",
+    "type": "barge_in",
+    "src_zh": "这批货物确实已经清关完成了，但海关抽检要求额外延迟三天放行。",
+    "full_en": "The shipment cleared initial documentation, but customs inspection forces an extra 3 day delay without release.",
+    "play_ratio": 0.42,
+    "listener_utt": "Perfect, so the truck can pick it up today!",
+    "critical_keywords": ["3", "without"]
+  },
+  {
+    "id": "bi-12",
+    "type": "barge_in",
+    "src_zh": "我们可以提供两年质保服务，不过人为进水或私自拆机不包含在内。",
+    "full_en": "We provide a two year warranty service, excluding water damage and unauthorized repairs.",
+    "play_ratio": 0.50,
+    "listener_utt": "Two year full coverage, even for accidental drops?",
+    "critical_keywords": ["excluding"]
+  },
+  {
+    "id": "bi-13",
+    "type": "barge_in",
+    "src_zh": "这个季度预算批下来了，但是只覆盖海外渠道，不包括国内投放。",
+    "full_en": "The quarterly budget is approved, but only for overseas channels and not domestic ad spend.",
+    "play_ratio": 0.42,
+    "listener_utt": "Great, let's put half into domestic campaigns.",
+    "critical_keywords": ["only", "not"]
+  },
+  {
+    "id": "bi-14",
+    "type": "barge_in",
+    "src_zh": "我们支持按月结算，但是每个月账单金额不能少于五千美元。",
+    "full_en": "We support monthly billing, but the minimum invoice cannot be lower than 5000 dollars per month.",
+    "play_ratio": 0.40,
+    "listener_utt": "Monthly billing is nice, we will start at 500 dollars.",
+    "critical_keywords": ["minimum", "cannot", "5000", "dollars"]
+  },
+  {
+    "id": "bi-15",
+    "type": "barge_in",
+    "src_zh": "用户数据会保存在法兰克福机房，但备份日志不会离开欧盟区域。",
+    "full_en": "Customer data stays in our Frankfurt cluster, and backup logs never leave the EU region.",
+    "play_ratio": 0.48,
+    "listener_utt": "Wait, where do the backup logs go?",
+    "critical_keywords": ["never"]
+  },
+  {
+    "id": "bi-16",
+    "type": "barge_in",
+    "src_zh": "我可以帮您先锁定这台服务器配置，但是保留期只有24小时。",
+    "full_en": "I can reserve this server configuration for you right now, but the hold only lasts 24 hours.",
+    "play_ratio": 0.50,
+    "listener_utt": "Thanks, I will confirm next Tuesday.",
+    "critical_keywords": ["only", "24"]
+  },
+  {
+    "id": "bi-17",
+    "type": "barge_in",
+    "src_zh": "首期功能可以按计划交付，但多语言导出模块要推迟到下个月十五号。",
+    "full_en": "Phase one features can ship on schedule, except multilingual export cannot land before the 15th.",
+    "play_ratio": 0.45,
+    "listener_utt": "Great, tell sales everything ships next week.",
+    "critical_keywords": ["except", "cannot", "15th"]
+  },
+  {
+    "id": "bi-18",
+    "type": "barge_in",
+    "src_zh": "旧版接口本季度还能正常调用，但下个月一号起不再接受新注册请求。",
+    "full_en": "The legacy endpoint stays online this quarter, but no new registrations are allowed after the 1st.",
+    "play_ratio": 0.46,
+    "listener_utt": "So we can onboard new partners on the old API next month?",
+    "critical_keywords": ["no", "1st"]
+  },
+  {
+    "id": "bi-19",
+    "type": "barge_in",
+    "src_zh": "方案 A 的初始费用确实更低，但算上维护成本其实比方案 B 贵百分之二十。",
+    "full_en": "Option A has a lower upfront fee, but including maintenance it costs 20 percent more than Option B.",
+    "play_ratio": 0.42,
+    "listener_utt": "Lower fee! Let's lock in Option A.",
+    "critical_keywords": ["20", "percent"]
+  },
+  {
+    "id": "bi-20",
+    "type": "barge_in",
+    "src_zh": "这次折扣可以叠加优惠券使用，但是不能超过订单总价的百分之三十。",
+    "full_en": "This discount stacks with coupons, except total savings cannot exceed 30 percent of the order.",
+    "play_ratio": 0.44,
+    "listener_utt": "Wait, I can stack two 25 percent coupons right?",
+    "critical_keywords": ["except", "cannot", "30", "percent"]
+  },
+  {
+    "id": "bc-01",
+    "type": "backchannel",
+    "src_zh": "所以我们第一阶段会先把核心延迟压下来。",
+    "full_en": "So in phase one we will bring down core latency first.",
+    "play_ratio": 0.50,
+    "listener_utt": "uh-huh"
+  },
+  {
+    "id": "bc-02",
+    "type": "backchannel",
+    "src_zh": "第二阶段再把术语记忆和工具侧信道接进来。",
+    "full_en": "And in phase two we will connect terminology memory and side-channel tools.",
+    "play_ratio": 0.55,
+    "listener_utt": "yeah"
+  },
+  {
+    "id": "bc-03",
+    "type": "backchannel",
+    "src_zh": "这一块我们已经在测试集上验证过稳定性了。",
+    "full_en": "We have already verified stability on our test suite for this component.",
+    "play_ratio": 0.48,
+    "listener_utt": "right"
+  },
+  {
+    "id": "bc-04",
+    "type": "backchannel",
+    "src_zh": "如果客户需要的话，我们也可以提供私有化镜像。",
+    "full_en": "If needed, we can also provide a private deployment image.",
+    "play_ratio": 0.52,
+    "listener_utt": "mm-hmm"
+  },
+  {
+    "id": "bc-05",
+    "type": "backchannel",
+    "src_zh": "关于报价结构，我再补充一下年度折扣。",
+    "full_en": "Regarding the pricing structure, let me add details on the annual discount.",
+    "play_ratio": 0.45,
+    "listener_utt": "okay"
+  },
+  {
+    "id": "bc-06",
+    "type": "backchannel",
+    "src_zh": "刚才那个指标是用十分钟长音频连续测出来的。",
+    "full_en": "That metric was measured continuously on ten-minute long-form audio.",
+    "play_ratio": 0.60,
+    "listener_utt": "嗯"
+  },
+  {
+    "id": "bc-07",
+    "type": "backchannel",
+    "src_zh": "我们这周会把新的测试用例全部补齐。",
+    "full_en": "We will add all the remaining test cases this week.",
+    "play_ratio": 0.50,
+    "listener_utt": "好的"
+  },
+  {
+    "id": "bc-08",
+    "type": "backchannel",
+    "src_zh": "部署的时候只需要挂载一个环境变量文件。",
+    "full_en": "During deployment you only need to mount one environment file.",
+    "play_ratio": 0.58,
+    "listener_utt": "got it"
+  },
+  {
+    "id": "bc-09",
+    "type": "backchannel",
+    "src_zh": "至于日志，我们默认走非阻塞异步写入。",
+    "full_en": "As for logging, we use non-blocking asynchronous writes by default.",
+    "play_ratio": 0.46,
+    "listener_utt": "sure"
+  },
+  {
+    "id": "bc-10",
+    "type": "backchannel",
+    "src_zh": "这样整体架构就比较干净了。",
+    "full_en": "That keeps the overall architecture pretty clean.",
+    "play_ratio": 0.50,
+    "listener_utt": "对对"
+  }
+]

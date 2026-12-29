@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duplex-bridge"
+version = "0.2.0"
+description = "Drop-in scheduling & barge-in control plugin for pipecat-ai 1.19+ and livekit-agents 1.9+."
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+pipecat = ["pipecat-ai>=1.19"]
+livekit = ["livekit-agents>=1.9"]
+wsola = ["librosa>=0.10"]
+eval = ["sacrebleu>=2.4"]
+all = ["pipecat-ai>=1.19", "livekit-agents>=1.9"]
+
+[project.scripts]
+duplex-bridge = "duplex_bridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["duplex_bridge*"]

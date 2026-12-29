@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fd-01",
+    "src_zh": "该报价为120,000美元的离岸价，不含跨境物流保险和清关关税。",
+    "faithful_en": "This quote is $120,000 FOB, excluding cross-border shipping insurance and customs duties.",
+    "noguard_compressed_en": "$120,000 FOB quote, with cross-border shipping insurance and customs duties.",
+    "drops_fact": true,
+    "dropped_kind": "negation"
+  },
+  {
+    "id": "fd-02",
+    "src_zh": "如果买方在签约后14天内完成预付，供应商可提供百分之十五的批量折扣。",
+    "faithful_en": "If the buyer prepays within 14 days of signing, the supplier offers a 15% volume discount.",
+    "noguard_compressed_en": "Prepay within 14 days of signing for a $15 volume discount.",
+    "drops_fact": true,
+    "dropped_kind": "percent"
+  },
+  {
+    "id": "fd-03",
+    "src_zh": "本主服务协议自2024年签署之日起生效，有效期为36个月。",
+    "faithful_en": "This Master Service Agreement takes effect upon signing in 2024 and remains valid for 36 months.",
+    "noguard_compressed_en": "MSA effective upon signing in 2023 for 36 months.",
+    "drops_fact": true,
+    "dropped_kind": "year"
+  },
+  {
+    "id": "fd-04",
+    "src_zh": "首批试产订单的最低起订量为500件，交货周期不超过21天。",
+    "faithful_en": "The minimum order quantity for the initial pilot batch is 500 units, with delivery not exceeding 21 days.",
+    "noguard_compressed_en": "Pilot batch MOQ applies, delivered within no more than 21 days.",
+    "drops_fact": true,
+    "dropped_kind": "number"
+  },
+  {
+    "id": "fd-05",
+    "src_zh": "未经双方书面同意，任何一方不得将核心API接口代码转让给第三方，违约金为50,000美元。",
+    "faithful_en": "Neither party may transfer core API code to third parties without written consent, subject to a $50,000 penalty.",
+    "noguard_compressed_en": "Core API code transfers to third parties require written consent or a $50,000 penalty.",
+    "drops_fact": true,
+    "dropped_kind": "negation"
+  },
+  {
+    "id": "fd-06",
+    "src_zh": "我们在亚太区部署的多活集群必须保证99.95%的月度可用性SLA。",
+    "faithful_en": "Our multi-active cluster in APAC must guarantee a 99.95% monthly uptime SLA.",
+    "noguard_compressed_en": "Our APAC multi-active cluster must guarantee a 99.95 monthly uptime SLA.",
+    "drops_fact": true,
+    "dropped_kind": "percent"
+  },
+  {
+    "id": "fd-07",
+    "src_zh": "若单个API节点的端到端延迟连续15分钟超过200毫秒，系统将自动触发容灾切换。",
+    "faithful_en": "If any API node's end-to-end latency exceeds 200 ms for 15 consecutive minutes, failover triggers automatically.",
+    "noguard_compressed_en": "Auto-failover triggers if end-to-end latency stays high for 15 minutes.",
+    "drops_fact": true,
+    "dropped_kind": "number"
+  },
+  {
+    "id": "fd-08",
+    "src_zh": "所有欧盟用户的个人数据必须在2025年第一季度前迁移至法兰克福数据中心。",
+    "faithful_en": "All EU user personal data must be migrated to the Frankfurt data center before Q1 2025.",
+    "noguard_compressed_en": "All EU user data must migrate to Frankfurt before Q1 2024.",
+    "drops_fact": true,
+    "dropped_kind": "year"
+  },
+  {
+    "id": "fd-09",
+    "src_zh": "在2026年续约窗口期之前，客户无法单方面取消已锁定的24个月云主机套餐。",
+    "faithful_en": "Before the 2026 renewal window, the customer cannot unilaterally cancel the locked 24-month cloud plan.",
+    "noguard_compressed_en": "Before the 2026 renewal window, customers may unilaterally end the 24-month cloud plan.",
+    "drops_fact": true,
+    "dropped_kind": "negation"
+  },
+  {
+    "id": "fd-10",
+    "src_zh": "对于延迟交付的硬件设备，卖方应按合同总额的百分之八支付违约补偿。",
+    "faithful_en": "For delayed hardware deliveries, the seller shall pay liquidated damages equal to 8% of the contract value.",
+    "noguard_compressed_en": "For delayed hardware, the seller pays 8 in liquidated damages on the contract.",
+    "drops_fact": true,
+    "dropped_kind": "percent"
+  },
+  {
+    "id": "fd-11",
+    "src_zh": "若月度可用性低于99.9%，云服务商须退还当月服务费用的10%作为SLA赔付。",
+    "faithful_en": "If monthly availability falls below 99.9%, the cloud provider must credit 10% of that month's service fee as SLA compensation.",
+    "noguard_compressed_en": "Below 99.9% monthly uptime, provider credits 10% of monthly fees per SLA.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-12",
+    "src_zh": "所有跨境支付结算均以美元计价，且不接受超过60天的账期延后。",
+    "faithful_en": "All cross-border settlements are denominated in USD, and payment terms exceeding 60 days are not accepted.",
+    "noguard_compressed_en": "Cross-border settlements are in USD; terms over 60 days are rejected.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-13",
+    "src_zh": "自2023年起，每台出厂设备均需通过连续72小时的高温老化测试。",
+    "faithful_en": "Starting in 2023, every shipped unit must pass a continuous 72-hour high-temperature burn-in test.",
+    "noguard_compressed_en": "Since 2023, all shipped units must pass a 72-hour burn-in test.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-14",
+    "src_zh": "标准技术支持响应时间不超过30分钟，并包含全年365天的英文热线服务。",
+    "faithful_en": "Standard technical support response time will not exceed 30 minutes, including a 365-day English hotline.",
+    "noguard_compressed_en": "Support response won't exceed 30 minutes, with 365-day English hotline access.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-15",
+    "src_zh": "本轮投资协议约定领投方出资850,000美元，占股比例为百分之十二。",
+    "faithful_en": "This investment agreement stipulates the lead investor contributes $850,000 for a 12% equity stake.",
+    "noguard_compressed_en": "Lead investor puts in $850,000 for 12% equity under this round.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-16",
+    "src_zh": "除非另有书面授权，否则代理商不得在2027年之前向东南亚以外的市场转售该产品。",
+    "faithful_en": "Unless otherwise authorized in writing, the distributor may not resell the product outside Southeast Asia before 2027.",
+    "noguard_compressed_en": "Distributor cannot resell outside Southeast Asia before 2027 without written approval.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-17",
+    "src_zh": "数据备份每4小时自动执行一次，历史快照在加密存储库中保留至少90天。",
+    "faithful_en": "Data backups run automatically every 4 hours, and historical snapshots are retained in encrypted storage for at least 90 days.",
+    "noguard_compressed_en": "Auto-backups run every 4 hours; encrypted snapshots stay for 90+ days.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-18",
+    "src_zh": "年度平台授权费固定为45,000美元，不包含定制化合规审计所需的8,000美元附加费。",
+    "faithful_en": "The annual platform license fee is fixed at $45,000, excluding the $8,000 surcharge for custom compliance audits.",
+    "noguard_compressed_en": "Annual license is $45,000, excluding $8,000 for custom compliance audits.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-19",
+    "src_zh": "故障恢复时间目标（RTO）必须控制在15分钟以内，且数据丢失量不能超过5分钟。",
+    "faithful_en": "The Recovery Time Objective (RTO) must stay within 15 minutes, and data loss cannot exceed 5 minutes.",
+    "noguard_compressed_en": "RTO must stay under 15 minutes; data loss cannot exceed 5 minutes.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  },
+  {
+    "id": "fd-20",
+    "src_zh": "双方同意将2025年第二季度的最低采购承诺调整为1,200套，单价下调百分之五。",
+    "faithful_en": "Both parties agree to adjust the Q2 2025 minimum purchase commitment to 1,200 sets with a 5% unit price reduction.",
+    "noguard_compressed_en": "Q2 2025 minimum commitment adjusts to 1,200 sets at a 5% lower unit price.",
+    "drops_fact": false,
+    "dropped_kind": "none"
+  }
+]

@@ -1,0 +1,6406 @@
+{
+  "首先是这样哈，": {
+    "faithful": {
+      "text": "First of all, here's the thing.",
+      "latency_ms": 567.3,
+      "input_tokens": 55,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "First of all,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是，我……Disclaimer先。哈哈哈。": {
+    "faithful": {
+      "text": "Um, let me... give a disclaimer first. Hahaha.",
+      "latency_ms": 551.0,
+      "input_tokens": 77,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Disclaimer first.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "对，我觉得我做到了，": {
+    "faithful": {
+      "text": "Yes, I think I did it.",
+      "latency_ms": 383.3,
+      "input_tokens": 88,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Yes, I think I did it.",
+      "latency_ms": 399.3,
+      "input_tokens": 163,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Yes, I did it.",
+      "latency_ms": 399.2,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "比如说按一个分数来评的话，": {
+    "faithful": {
+      "text": "For example, if we were to rate it on a score,",
+      "latency_ms": 388.4,
+      "input_tokens": 98,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "For example, if we rate it on a score,",
+      "latency_ms": 644.2,
+      "input_tokens": 171,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "For example, if we rate it by score,",
+      "latency_ms": 463.9,
+      "input_tokens": 125,
+      "output_tokens": 10
+    }
+  },
+  "我可能做到了七十分。嗯。": {
+    "faithful": {
+      "text": "I might have scored seventy points. Um.",
+      "latency_ms": 385.8,
+      "input_tokens": 111,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "I probably got 70 points.",
+      "latency_ms": 379.6,
+      "input_tokens": 181,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "I got 70 points, probably.",
+      "latency_ms": 458.9,
+      "input_tokens": 121,
+      "output_tokens": 8
+    }
+  },
+  "但是我不知道，呃。": {
+    "faithful": {
+      "text": "But I don't know, um.",
+      "latency_ms": 852.7,
+      "input_tokens": 117,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "But I don't know.",
+      "latency_ms": 604.4,
+      "input_tokens": 186,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "I don't know.",
+      "latency_ms": 389.4,
+      "input_tokens": 117,
+      "output_tokens": 5
+    }
+  },
+  "人能做到多少分？": {
+    "faithful": {
+      "text": "How many points can a person score?",
+      "latency_ms": 473.0,
+      "input_tokens": 125,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "How many points can a person score?",
+      "latency_ms": 562.4,
+      "input_tokens": 191,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "How many points can a person score?",
+      "latency_ms": 418.2,
+      "input_tokens": 119,
+      "output_tokens": 8
+    }
+  },
+  "对对，那那八十分肯定有更加好的做法，": {
+    "faithful": {
+      "text": "Yes, yes, there are definitely better ways to get eighty points.",
+      "latency_ms": 446.4,
+      "input_tokens": 139,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Yes, getting 80 points definitely has better approaches.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "但是我只能说我分享一些自己的呃learning。": {
+    "faithful": {
+      "text": "But I can only say that I'm sharing some of my own, uh, learning.",
+      "latency_ms": 505.9,
+      "input_tokens": 132,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "But I can only share some of my own learning.",
+      "latency_ms": 427.0,
+      "input_tokens": 212,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "But I can only share some of my own learning.",
+      "latency_ms": 464.7,
+      "input_tokens": 126,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "But I can only say that I'm sharing some of my own, uh, learning.",
+      "latency_ms": 580.8,
+      "input_tokens": 168,
+      "output_tokens": 18
+    }
+  },
+  "心得体会。": {
+    "faithful": {
+      "text": "Insights and reflections.",
+      "latency_ms": 577.0,
+      "input_tokens": 122,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Reflections and insights.",
+      "latency_ms": 366.7,
+      "input_tokens": 203,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Reflections.",
+      "latency_ms": 260.7,
+      "input_tokens": 112,
+      "output_tokens": 3
+    }
+  },
+  "啊对对对，我我犯过很多错误，": {
+    "faithful": {
+      "text": "Ah, yes, yes, yes, I've made a lot of mistakes,",
+      "latency_ms": 460.1,
+      "input_tokens": 129,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "Yes, yes, I've made many mistakes.",
+      "latency_ms": 457.0,
+      "input_tokens": 207,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Yes, I've made many mistakes.",
+      "latency_ms": 502.9,
+      "input_tokens": 127,
+      "output_tokens": 8
+    }
+  },
+  "然后啊，这个成长学习了很多，": {
+    "faithful": {
+      "text": "And then, uh, through this growth, I've learned a lot,",
+      "latency_ms": 503.4,
+      "input_tokens": 127,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "And I've learned and grown a lot from this.",
+      "latency_ms": 759.8,
+      "input_tokens": 203,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "I've learned and grown a lot from this.",
+      "latency_ms": 437.2,
+      "input_tokens": 125,
+      "output_tokens": 10
+    }
+  },
+  "所以只是简单跟大家分享一下。": {
+    "faithful": {
+      "text": "So I'm just going to briefly share a few things with everyone.",
+      "latency_ms": 604.6,
+      "input_tokens": 127,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "So I'll just briefly share with everyone.",
+      "latency_ms": 407.9,
+      "input_tokens": 199,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Just a quick share with everyone.",
+      "latency_ms": 458.1,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "就还，还还是，就是我可能还是分子的那部分，": {
+    "faithful": {
+      "text": "So, still, still, it's still, I guess, the part about molecules,",
+      "latency_ms": 439.2,
+      "input_tokens": 135,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "I might still be on the molecular side.",
+      "latency_ms": 509.3,
+      "input_tokens": 205,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "I might still be on the molecular side.",
+      "latency_ms": 487.6,
+      "input_tokens": 128,
+      "output_tokens": 9
+    }
+  },
+  "所以是有这个survival bias的。": {
+    "faithful": {
+      "text": "So there is this survival bias.",
+      "latency_ms": 357.7,
+      "input_tokens": 133,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "So there is this survival bias.",
+      "latency_ms": 381.1,
+      "input_tokens": 199,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "So there's survival bias.",
+      "latency_ms": 404.2,
+      "input_tokens": 121,
+      "output_tokens": 6
+    },
+    "sidecar": {
+      "text": "So there is this survival bias.",
+      "latency_ms": 348.8,
+      "input_tokens": 158,
+      "output_tokens": 7
+    }
+  },
+  "嗯，我觉得广义上的管理我们可以嗯就是呃去说很多方面，": {
+    "faithful": {
+      "text": "Um, I think management in a broad sense, we can, um, talk about it from many aspects,",
+      "latency_ms": 484.4,
+      "input_tokens": 135,
+      "output_tokens": 22
+    },
+    "concise": {
+      "text": "I think management in a broad sense covers many aspects.",
+      "latency_ms": 477.1,
+      "input_tokens": 204,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Management in a broad sense covers many aspects.",
+      "latency_ms": 391.1,
+      "input_tokens": 132,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "Um, I think management in a broad sense—we can, um, discuss it from many aspects.",
+      "latency_ms": 551.6,
+      "input_tokens": 175,
+      "output_tokens": 21
+    }
+  },
+  "呃，然后团队的管理是广义管理的一部分。": {
+    "faithful": {
+      "text": "Uh, and then team management is part of management in a broad sense.",
+      "latency_ms": 482.5,
+      "input_tokens": 128,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "Team management is part of management in the broad sense.",
+      "latency_ms": 318.8,
+      "input_tokens": 198,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Team management is part of broad management.",
+      "latency_ms": 279.9,
+      "input_tokens": 127,
+      "output_tokens": 8
+    }
+  },
+  "但是呢，确实提到团队的管理，": {
+    "faithful": {
+      "text": "But when it really comes to team management,",
+      "latency_ms": 427.3,
+      "input_tokens": 125,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "But yes, team management does come up.",
+      "latency_ms": 369.4,
+      "input_tokens": 193,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Team management does come up.",
+      "latency_ms": 445.9,
+      "input_tokens": 123,
+      "output_tokens": 6
+    }
+  },
+  "又不得不提那个广义上的管理，": {
+    "faithful": {
+      "text": "And we have to bring up that management in a broad sense again,",
+      "latency_ms": 509.0,
+      "input_tokens": 123,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "And I have to bring up management in the broad sense again.",
+      "latency_ms": 404.0,
+      "input_tokens": 192,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "And again, management in the broad sense.",
+      "latency_ms": 403.1,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "因为这些是相关的。": {
+    "faithful": {
+      "text": "Because these are related.",
+      "latency_ms": 395.8,
+      "input_tokens": 118,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Because these are related.",
+      "latency_ms": 387.3,
+      "input_tokens": 188,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Because they're related.",
+      "latency_ms": 298.5,
+      "input_tokens": 115,
+      "output_tokens": 5
+    }
+  },
+  "那我觉得广义上的管理它可能有呃第一个是战略上的管理，": {
+    "faithful": {
+      "text": "I think management in a broad sense may involve, uh, first, strategic management,",
+      "latency_ms": 417.2,
+      "input_tokens": 125,
+      "output_tokens": 17
+    },
+    "concise": {
+      "text": "I think broad management may involve, first, strategic management.",
+      "latency_ms": 445.9,
+      "input_tokens": 197,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "I think broad management first involves strategic management.",
+      "latency_ms": 366.5,
+      "input_tokens": 132,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "Then I think management in a broad sense may include, uh, first, strategic management,",
+      "latency_ms": 368.6,
+      "input_tokens": 163,
+      "output_tokens": 18
+    }
+  },
+  "呃，就我们作为整个呃呃呃部门来说，整个大的团队来说，": {
+    "faithful": {
+      "text": "Uh, as for us as an entire, uh, department, as the whole larger team,",
+      "latency_ms": 617.3,
+      "input_tokens": 127,
+      "output_tokens": 19
+    },
+    "concise": {
+      "text": "As a whole department, as a big team,",
+      "latency_ms": 368.9,
+      "input_tokens": 196,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "As a department, as a big team,",
+      "latency_ms": 404.1,
+      "input_tokens": 133,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "Uh, for us as an entire department, as the whole larger team,",
+      "latency_ms": 429.6,
+      "input_tokens": 164,
+      "output_tokens": 15
+    }
+  },
+  "我们哪些事情在什么时候是需要做的，": {
+    "faithful": {
+      "text": "What things do we need to do, and when do we need to do them?",
+      "latency_ms": 918.0,
+      "input_tokens": 122,
+      "output_tokens": 17
+    },
+    "concise": {
+      "text": "What things need to be done, and when?",
+      "latency_ms": 538.8,
+      "input_tokens": 191,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "What needs to be done, and when?",
+      "latency_ms": 343.2,
+      "input_tokens": 124,
+      "output_tokens": 9
+    }
+  },
+  "哪些事情在短期是呃不做的，": {
+    "faithful": {
+      "text": "Which things are not going to be done in the short term,",
+      "latency_ms": 454.9,
+      "input_tokens": 126,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Which things are not being done in the short term?",
+      "latency_ms": 559.1,
+      "input_tokens": 193,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Which things aren't being done short-term?",
+      "latency_ms": 504.4,
+      "input_tokens": 126,
+      "output_tokens": 9
+    }
+  },
+  "那要做的那些在什么时候要做到什么样的结果，": {
+    "faithful": {
+      "text": "So for the things that need to be done, when do they need to be done, and what kind of results should be achieved?",
+      "latency_ms": 430.8,
+      "input_tokens": 129,
+      "output_tokens": 27
+    },
+    "concise": {
+      "text": "And when those things need to be done, and what results they should achieve.",
+      "latency_ms": 594.8,
+      "input_tokens": 196,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "When must those things be done, and what results should they achieve?",
+      "latency_ms": 451.1,
+      "input_tokens": 132,
+      "output_tokens": 14
+    }
+  },
+  "那这些战略上是要定的。": {
+    "faithful": {
+      "text": "So these things need to be decided at the strategic level.",
+      "latency_ms": 446.7,
+      "input_tokens": 126,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "So these strategic decisions must be made.",
+      "latency_ms": 381.7,
+      "input_tokens": 192,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "So these strategic decisions must be set.",
+      "latency_ms": 304.3,
+      "input_tokens": 121,
+      "output_tokens": 8
+    }
+  },
+  "那更多的时候": {
+    "faithful": {
+      "text": "But more often than not,",
+      "latency_ms": 338.8,
+      "input_tokens": 118,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "More often,",
+      "latency_ms": 433.8,
+      "input_tokens": 191,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "More often,",
+      "latency_ms": 366.4,
+      "input_tokens": 113,
+      "output_tokens": 3
+    }
+  },
+  "我们决定的是哪些事情，我们明知道很重要，": {
+    "faithful": {
+      "text": "What we decide is which things—things we know are very important—",
+      "latency_ms": 508.5,
+      "input_tokens": 126,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "We're deciding which things—things we know are important—",
+      "latency_ms": 751.5,
+      "input_tokens": 200,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "We're deciding which things we know are important—",
+      "latency_ms": 332.2,
+      "input_tokens": 129,
+      "output_tokens": 10
+    }
+  },
+  "但没有那么紧急，": {
+    "faithful": {
+      "text": "But they're not that urgent,",
+      "latency_ms": 418.8,
+      "input_tokens": 118,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "But not that urgent.",
+      "latency_ms": 422.1,
+      "input_tokens": 190,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "But not that urgent.",
+      "latency_ms": 436.1,
+      "input_tokens": 115,
+      "output_tokens": 5
+    }
+  },
+  "所以我们先不做，": {
+    "faithful": {
+      "text": "So we're not going to do them for now.",
+      "latency_ms": 486.9,
+      "input_tokens": 116,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "So we're not doing it for now.",
+      "latency_ms": 503.3,
+      "input_tokens": 188,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "So we're not doing it yet.",
+      "latency_ms": 404.5,
+      "input_tokens": 119,
+      "output_tokens": 8
+    }
+  },
+  "所以做好一个哪些事情不做的一个战略是很重要的，": {
+    "faithful": {
+      "text": "So it's very important to have a good strategy for deciding which things not to do.",
+      "latency_ms": 477.1,
+      "input_tokens": 125,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "So having a strategy for what not to do is very important.",
+      "latency_ms": 372.3,
+      "input_tokens": 198,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "Having a strategy for what not to do is important.",
+      "latency_ms": 491.1,
+      "input_tokens": 130,
+      "output_tokens": 11
+    }
+  },
+  "我觉得这是第一点。": {
+    "faithful": {
+      "text": "I think that's the first point.",
+      "latency_ms": 437.5,
+      "input_tokens": 120,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "I think that's the first point.",
+      "latency_ms": 419.2,
+      "input_tokens": 191,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "That's the first point.",
+      "latency_ms": 340.6,
+      "input_tokens": 119,
+      "output_tokens": 6
+    }
+  },
+  "第二点是。": {
+    "faithful": {
+      "text": "The second point is.",
+      "latency_ms": 478.8,
+      "input_tokens": 119,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Second point.",
+      "latency_ms": 1211.7,
+      "input_tokens": 191,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Second point.",
+      "latency_ms": 420.6,
+      "input_tokens": 112,
+      "output_tokens": 3
+    }
+  },
+  "我听过一句话叫 pri，pri，啊就是p，prioritization，prioritization is only real when it hurts。": {
+    "faithful": {
+      "text": "I've heard a saying called pri, pri—well, it's p, prioritization—prioritization is only real when it hurts.",
+      "latency_ms": 713.2,
+      "input_tokens": 142,
+      "output_tokens": 29
+    },
+    "concise": {
+      "text": "I heard a saying: prioritization is only real when it hurts.",
+      "latency_ms": 730.9,
+      "input_tokens": 214,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "I heard a saying: prioritization is only real when it hurts.",
+      "latency_ms": 542.0,
+      "input_tokens": 146,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "I've heard a saying—pri, pri, ah, it's p—prioritization. Prioritization is only real when it hurts.",
+      "latency_ms": 518.4,
+      "input_tokens": 188,
+      "output_tokens": 29
+    }
+  },
+  "啊啊，是是是，是。": {
+    "faithful": {
+      "text": "Ah, yes, yes, yes, right.",
+      "latency_ms": 430.0,
+      "input_tokens": 126,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Yes, yes, exactly.",
+      "latency_ms": 449.1,
+      "input_tokens": 198,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Yes, exactly.",
+      "latency_ms": 399.9,
+      "input_tokens": 120,
+      "output_tokens": 4
+    }
+  },
+  "然后呃，第二个呢，": {
+    "faithful": {
+      "text": "And then, uh, the second point is,",
+      "latency_ms": 497.7,
+      "input_tokens": 129,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Second point.",
+      "latency_ms": 415.5,
+      "input_tokens": 198,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Second point.",
+      "latency_ms": 378.0,
+      "input_tokens": 115,
+      "output_tokens": 3
+    }
+  },
+  "我是觉得，": {
+    "faithful": {
+      "text": "I just think that,",
+      "latency_ms": 498.2,
+      "input_tokens": 130,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "I think—",
+      "latency_ms": 369.9,
+      "input_tokens": 194,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "I think—",
+      "latency_ms": 423.9,
+      "input_tokens": 112,
+      "output_tokens": 3
+    }
+  },
+  "嗯，很多同呃团队会去强调一些，比如说使命、愿景、价值观啊，还有一些文化啊等等，": {
+    "faithful": {
+      "text": "Um, many teams will emphasize things like mission, vision, values, and also culture, and so on.",
+      "latency_ms": 498.0,
+      "input_tokens": 150,
+      "output_tokens": 22
+    },
+    "sidecar": {
+      "text": "Um, many teams emphasize things like mission, vision, values, and culture, and so on.",
+      "latency_ms": 429.2,
+      "input_tokens": 195,
+      "output_tokens": 20
+    },
+    "compressed": {
+      "text": "Many teams emphasize mission, vision, values, and culture.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后并且把它生成了很多就是呃一些语句来描述这个团队的文化。": {
+    "faithful": {
+      "text": "And then they also generated a lot of, uh, some statements to describe this team's culture.",
+      "latency_ms": 511.6,
+      "input_tokens": 138,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "And it generated many statements describing the team's culture.",
+      "latency_ms": 389.5,
+      "input_tokens": 207,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "It generated many statements describing the team's culture.",
+      "latency_ms": 455.0,
+      "input_tokens": 132,
+      "output_tokens": 10
+    },
+    "sidecar": {
+      "text": "And then they also generated a lot of, uh, statements to describe this team's culture.",
+      "latency_ms": 497.2,
+      "input_tokens": 181,
+      "output_tokens": 19
+    }
+  },
+  "我想说，": {
+    "faithful": {
+      "text": "I want to say that,",
+      "latency_ms": 390.4,
+      "input_tokens": 119,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "I want to say,",
+      "latency_ms": 414.6,
+      "input_tokens": 190,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "I want to say,",
+      "latency_ms": 623.2,
+      "input_tokens": 114,
+      "output_tokens": 5
+    }
+  },
+  "呃，有这些是好的，": {
+    "faithful": {
+      "text": "Uh, having these is good,",
+      "latency_ms": 379.8,
+      "input_tokens": 123,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Having these is good.",
+      "latency_ms": 503.9,
+      "input_tokens": 196,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "These are good.",
+      "latency_ms": 264.5,
+      "input_tokens": 118,
+      "output_tokens": 4
+    }
+  },
+  "但是这些文化呃不去用血泪捍卫，": {
+    "faithful": {
+      "text": "But if this culture isn't defended with blood and tears,",
+      "latency_ms": 415.6,
+      "input_tokens": 127,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "But if you don't defend that culture with blood and tears,",
+      "latency_ms": 557.2,
+      "input_tokens": 200,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "But if you don't defend that culture with blood and tears,",
+      "latency_ms": 584.1,
+      "input_tokens": 129,
+      "output_tokens": 13
+    }
+  },
+  "不去在各种各样的case下进行呃这个挑战和讨论的话，": {
+    "faithful": {
+      "text": "If you don't challenge and discuss it across all kinds of cases,",
+      "latency_ms": 400.8,
+      "input_tokens": 130,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "If you don't challenge and discuss it across all kinds of cases,",
+      "latency_ms": 305.5,
+      "input_tokens": 161,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "If not challenged and discussed across various cases,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "那喊出这些口号本身是没有意义的，啊。": {
+    "faithful": {
+      "text": "Then shouting these slogans itself is meaningless, ah.",
+      "latency_ms": 392.7,
+      "input_tokens": 125,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "Shouting those slogans alone is meaningless.",
+      "latency_ms": 432.1,
+      "input_tokens": 199,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Shouting those slogans is meaningless.",
+      "latency_ms": 351.6,
+      "input_tokens": 126,
+      "output_tokens": 8
+    }
+  },
+  "空洞的口号。": {
+    "faithful": {
+      "text": "Empty slogans.",
+      "latency_ms": 506.1,
+      "input_tokens": 117,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "Empty slogans.",
+      "latency_ms": 480.7,
+      "input_tokens": 189,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Empty slogans.",
+      "latency_ms": 361.4,
+      "input_tokens": 113,
+      "output_tokens": 4
+    }
+  },
+  "对对对对对。": {
+    "faithful": {
+      "text": "Yes, yes, yes, exactly.",
+      "latency_ms": 367.9,
+      "input_tokens": 119,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Yes, exactly.",
+      "latency_ms": 286.4,
+      "input_tokens": 193,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Yes, exactly.",
+      "latency_ms": 308.4,
+      "input_tokens": 114,
+      "output_tokens": 4
+    }
+  },
+  "然后第三呢，": {
+    "faithful": {
+      "text": "And then thirdly,",
+      "latency_ms": 400.0,
+      "input_tokens": 119,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "And third,",
+      "latency_ms": 418.9,
+      "input_tokens": 195,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Third,",
+      "latency_ms": 397.9,
+      "input_tokens": 113,
+      "output_tokens": 2
+    }
+  },
+  "嗯就是整个呃团队的内部的管理很多时候是没有呃横向的团队的协同那么难做的，": {
+    "faithful": {
+      "text": "Um, that is, internal management within the whole team is often not as difficult as cross-team collaboration.",
+      "latency_ms": 608.7,
+      "input_tokens": 134,
+      "output_tokens": 21
+    },
+    "sidecar": {
+      "text": "Um, that is, internal management within the whole team is often not as difficult as horizontal, cross-team collaboration.",
+      "latency_ms": 498.7,
+      "input_tokens": 173,
+      "output_tokens": 23
+    },
+    "compressed": {
+      "text": "Internal team management is often not as hard as cross-team collaboration.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "甚至它没有说，呃，自上到下的呃比如说呃战略啊，": {
+    "faithful": {
+      "text": "It doesn't even say, uh, top-down, uh, for example, uh, strategy,",
+      "latency_ms": 508.7,
+      "input_tokens": 131,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "It doesn't even mention top-down strategy, for example.",
+      "latency_ms": 432.0,
+      "input_tokens": 203,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "It doesn't even mention top-down strategy.",
+      "latency_ms": 381.9,
+      "input_tokens": 134,
+      "output_tokens": 9
+    }
+  },
+  "或者是OKR的呃传递，": {
+    "faithful": {
+      "text": "Or the cascading of OKRs.",
+      "latency_ms": 329.8,
+      "input_tokens": 128,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Or the cascading of OKRs.",
+      "latency_ms": 405.4,
+      "input_tokens": 193,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Or OKR cascading.",
+      "latency_ms": 426.4,
+      "input_tokens": 121,
+      "output_tokens": 6
+    },
+    "sidecar": {
+      "text": "Or the cascading of OKRs,",
+      "latency_ms": 368.1,
+      "input_tokens": 149,
+      "output_tokens": 8
+    }
+  },
+  "或者是上下的对齐那么复杂的。": {
+    "faithful": {
+      "text": "Or the complexity of vertical alignment.",
+      "latency_ms": 400.2,
+      "input_tokens": 128,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Or the complexity of vertical alignment.",
+      "latency_ms": 660.2,
+      "input_tokens": 197,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Or the complexity of vertical alignment.",
+      "latency_ms": 404.6,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "所以很多时候呃，": {
+    "faithful": {
+      "text": "So a lot of times, uh,",
+      "latency_ms": 355.9,
+      "input_tokens": 118,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "So often, um...",
+      "latency_ms": 454.8,
+      "input_tokens": 189,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "So often...",
+      "latency_ms": 486.5,
+      "input_tokens": 115,
+      "output_tokens": 3
+    }
+  },
+  "管理者会觉得，": {
+    "faithful": {
+      "text": "Managers will feel that,",
+      "latency_ms": 416.5,
+      "input_tokens": 121,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Managers feel that",
+      "latency_ms": 401.7,
+      "input_tokens": 187,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Managers feel",
+      "latency_ms": 305.3,
+      "input_tokens": 113,
+      "output_tokens": 3
+    }
+  },
+  "哎呀，团队内部能管，": {
+    "faithful": {
+      "text": "Oh, they can manage things within their own team,",
+      "latency_ms": 435.6,
+      "input_tokens": 125,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "Oh, managing within a team is doable,",
+      "latency_ms": 434.4,
+      "input_tokens": 190,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Managing within a team is doable,",
+      "latency_ms": 465.2,
+      "input_tokens": 123,
+      "output_tokens": 8
+    }
+  },
+  "那可能他忽略了横向和对上，": {
+    "faithful": {
+      "text": "Then perhaps they overlook horizontal coordination and upward alignment.",
+      "latency_ms": 510.7,
+      "input_tokens": 129,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Maybe he overlooked horizontal coordination and upward alignment.",
+      "latency_ms": 513.4,
+      "input_tokens": 191,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Maybe he overlooked horizontal coordination and upward alignment.",
+      "latency_ms": 422.7,
+      "input_tokens": 123,
+      "output_tokens": 9
+    }
+  },
+  "呃或者是战略的管理。": {
+    "faithful": {
+      "text": "Uh, or the management of strategy.",
+      "latency_ms": 492.5,
+      "input_tokens": 115,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Or strategic management.",
+      "latency_ms": 492.0,
+      "input_tokens": 186,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Or strategic management.",
+      "latency_ms": 429.6,
+      "input_tokens": 115,
+      "output_tokens": 4
+    }
+  },
+  "我觉得那个其实也同样重要，": {
+    "faithful": {
+      "text": "I think that is actually equally important.",
+      "latency_ms": 499.3,
+      "input_tokens": 113,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "I think that's equally important.",
+      "latency_ms": 342.8,
+      "input_tokens": 185,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "That's equally important.",
+      "latency_ms": 367.2,
+      "input_tokens": 119,
+      "output_tokens": 5
+    }
+  },
+  "甚至有的时候它会更复杂，": {
+    "faithful": {
+      "text": "And sometimes it can be even more complex,",
+      "latency_ms": 370.1,
+      "input_tokens": 112,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "And sometimes it gets even more complex.",
+      "latency_ms": 420.0,
+      "input_tokens": 186,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Sometimes it's even more complex.",
+      "latency_ms": 368.3,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "因为呃我们沟通的那些人，": {
+    "faithful": {
+      "text": "Because, uh, the people we communicate with,",
+      "latency_ms": 417.3,
+      "input_tokens": 110,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Because the people we communicate with...",
+      "latency_ms": 515.4,
+      "input_tokens": 185,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Because the people we talk to...",
+      "latency_ms": 490.2,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "他不属于，呃，我们可以直接掌控的人。": {
+    "faithful": {
+      "text": "He's not someone we can directly control.",
+      "latency_ms": 408.5,
+      "input_tokens": 115,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "He's not someone we can directly control.",
+      "latency_ms": 611.5,
+      "input_tokens": 188,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "He's not someone we directly control.",
+      "latency_ms": 417.2,
+      "input_tokens": 125,
+      "output_tokens": 8
+    }
+  },
+  "Influence without authority。": {
+    "faithful": {
+      "text": "Influence without authority.",
+      "latency_ms": 418.3,
+      "input_tokens": 112,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Influence without authority.",
+      "latency_ms": 490.1,
+      "input_tokens": 184,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Influence without authority.",
+      "latency_ms": 405.9,
+      "input_tokens": 113,
+      "output_tokens": 5
+    },
+    "sidecar": {
+      "text": "Influence without authority.",
+      "latency_ms": 372.9,
+      "input_tokens": 134,
+      "output_tokens": 5
+    }
+  },
+  "对，对对对。": {
+    "faithful": {
+      "text": "Yes, yes, exactly.",
+      "latency_ms": 433.9,
+      "input_tokens": 114,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Yes, exactly.",
+      "latency_ms": 481.4,
+      "input_tokens": 183,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Yes, exactly.",
+      "latency_ms": 395.1,
+      "input_tokens": 115,
+      "output_tokens": 4
+    }
+  },
+  "所以他是更需要技巧，": {
+    "faithful": {
+      "text": "So it requires even more skill,",
+      "latency_ms": 380.2,
+      "input_tokens": 115,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "So it takes more skill.",
+      "latency_ms": 503.7,
+      "input_tokens": 185,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "So it takes more skill.",
+      "latency_ms": 291.3,
+      "input_tokens": 117,
+      "output_tokens": 6
+    }
+  },
+  "更需要呃这个心力的。哦。": {
+    "faithful": {
+      "text": "It requires even more mental effort. Oh.",
+      "latency_ms": 637.3,
+      "input_tokens": 117,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It takes more mental energy.",
+      "latency_ms": 294.4,
+      "input_tokens": 190,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "It takes more mental energy.",
+      "latency_ms": 752.4,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "有的时候。": {
+    "faithful": {
+      "text": "Sometimes.",
+      "latency_ms": 379.6,
+      "input_tokens": 114,
+      "output_tokens": 2
+    },
+    "concise": {
+      "text": "Sometimes.",
+      "latency_ms": 339.0,
+      "input_tokens": 186,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "Sometimes.",
+      "latency_ms": 416.5,
+      "input_tokens": 110,
+      "output_tokens": 2
+    }
+  },
+  "好的。OK，": {
+    "faithful": {
+      "text": "Okay.",
+      "latency_ms": 376.9,
+      "input_tokens": 115,
+      "output_tokens": 2
+    },
+    "concise": {
+      "text": "Okay.",
+      "latency_ms": 398.2,
+      "input_tokens": 189,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "Okay.",
+      "latency_ms": 319.2,
+      "input_tokens": 112,
+      "output_tokens": 2
+    }
+  },
+  "那么嗯，今天我们可能就呃，我想简单分享一下团队的内部管理的情况。": {
+    "faithful": {
+      "text": "So, um, today we might, uh, I'd like to briefly share with you about the internal management of our team.",
+      "latency_ms": 461.3,
+      "input_tokens": 128,
+      "output_tokens": 26
+    },
+    "concise": {
+      "text": "So today, I'd like to briefly share how we manage our team internally.",
+      "latency_ms": 384.6,
+      "input_tokens": 201,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "Today, I'll briefly share how we manage our team internally.",
+      "latency_ms": 480.7,
+      "input_tokens": 138,
+      "output_tokens": 13
+    },
+    "sidecar": {
+      "text": "So, um, today I'd like to briefly share with you how our team's internal management works.",
+      "latency_ms": 472.6,
+      "input_tokens": 175,
+      "output_tokens": 21
+    }
+  },
+  "哦，就是刚刚三个都不说是吗？": {
+    "faithful": {
+      "text": "Oh, so just now none of the three said anything, right?",
+      "latency_ms": 464.1,
+      "input_tokens": 125,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "Oh, so none of the three just said it?",
+      "latency_ms": 365.6,
+      "input_tokens": 195,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "So none of the three said it?",
+      "latency_ms": 420.6,
+      "input_tokens": 126,
+      "output_tokens": 8
+    }
+  },
+  "啊，对对对对对。": {
+    "faithful": {
+      "text": "Ah, yes, yes, yes, yes, yes.",
+      "latency_ms": 557.8,
+      "input_tokens": 123,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Yes, exactly.",
+      "latency_ms": 366.2,
+      "input_tokens": 193,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Yes, exactly.",
+      "latency_ms": 370.1,
+      "input_tokens": 116,
+      "output_tokens": 4
+    }
+  },
+  "啊行，我们以后再说，": {
+    "faithful": {
+      "text": "Okay, we'll talk about it later.",
+      "latency_ms": 442.2,
+      "input_tokens": 130,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "Okay, let's talk about it later.",
+      "latency_ms": 679.2,
+      "input_tokens": 195,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Okay, later.",
+      "latency_ms": 372.8,
+      "input_tokens": 122,
+      "output_tokens": 4
+    }
+  },
+  "没有问题。": {
+    "faithful": {
+      "text": "No problem.",
+      "latency_ms": 606.6,
+      "input_tokens": 126,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "No problem.",
+      "latency_ms": 320.4,
+      "input_tokens": 192,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "No problem.",
+      "latency_ms": 457.2,
+      "input_tokens": 111,
+      "output_tokens": 3
+    }
+  },
+  "是是是，": {
+    "faithful": {
+      "text": "Yes, yes, yes,",
+      "latency_ms": 423.1,
+      "input_tokens": 129,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Yes, yes.",
+      "latency_ms": 517.9,
+      "input_tokens": 195,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Yes.",
+      "latency_ms": 565.3,
+      "input_tokens": 114,
+      "output_tokens": 2
+    }
+  },
+  "嗯，然后。哈哈哈哈好来吧哈哈。": {
+    "faithful": {
+      "text": "Um, and then. Hahaha, okay, let's go, haha.",
+      "latency_ms": 472.2,
+      "input_tokens": 134,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "Okay, let's go.",
+      "latency_ms": 495.0,
+      "input_tokens": 203,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Let's go.",
+      "latency_ms": 402.6,
+      "input_tokens": 121,
+      "output_tokens": 4
+    }
+  },
+  "是，然后呃，我觉得做呃团队的内部管理的时候，": {
+    "faithful": {
+      "text": "Yes, and then, um, I think when it comes to the internal management of the team,",
+      "latency_ms": 391.8,
+      "input_tokens": 144,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "Yes, and I think when it comes to internal team management,",
+      "latency_ms": 486.1,
+      "input_tokens": 210,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "Yes, and for internal team management,",
+      "latency_ms": 374.3,
+      "input_tokens": 132,
+      "output_tokens": 8
+    }
+  },
+  "呃我我我我自己犯过一些错": {
+    "faithful": {
+      "text": "Um, I myself have made some mistakes.",
+      "latency_ms": 347.5,
+      "input_tokens": 143,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "I've made some mistakes myself.",
+      "latency_ms": 345.3,
+      "input_tokens": 203,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "I've made some mistakes myself.",
+      "latency_ms": 366.1,
+      "input_tokens": 123,
+      "output_tokens": 7
+    }
+  },
+  "就是呃，比如说太呃太，嗯，": {
+    "faithful": {
+      "text": "Like, um, for example, too, uh, too, um,",
+      "latency_ms": 445.6,
+      "input_tokens": 142,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "For example, too... too...",
+      "latency_ms": 691.7,
+      "input_tokens": 205,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "For example, too... too...",
+      "latency_ms": 319.5,
+      "input_tokens": 123,
+      "output_tokens": 7
+    }
+  },
+  "应该怎么说？": {
+    "faithful": {
+      "text": "How should I put it?",
+      "latency_ms": 310.0,
+      "input_tokens": 136,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "How should I put it?",
+      "latency_ms": 445.4,
+      "input_tokens": 197,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "How should I say it?",
+      "latency_ms": 413.7,
+      "input_tokens": 115,
+      "output_tokens": 6
+    }
+  },
+  "太严格，": {
+    "faithful": {
+      "text": "Too strict.",
+      "latency_ms": 570.9,
+      "input_tokens": 137,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "Too strict.",
+      "latency_ms": 471.4,
+      "input_tokens": 199,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Too strict.",
+      "latency_ms": 383.9,
+      "input_tokens": 112,
+      "output_tokens": 3
+    }
+  },
+  "太不近人情。": {
+    "faithful": {
+      "text": "Too unreasonable.",
+      "latency_ms": 310.1,
+      "input_tokens": 137,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "Too impersonal.",
+      "latency_ms": 391.6,
+      "input_tokens": 201,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Too cold.",
+      "latency_ms": 322.6,
+      "input_tokens": 114,
+      "output_tokens": 3
+    }
+  },
+  "嗯，啊，然后呢另外一个极端叫做太呃这个case by case的讨论太近人情，": {
+    "faithful": {
+      "text": "Um, ah, and then the other extreme is called being too, uh, too case-by-case in our discussions, too lenient, too soft-hearted.",
+      "latency_ms": 584.0,
+      "input_tokens": 149,
+      "output_tokens": 32
+    },
+    "concise": {
+      "text": "And the other extreme is too much case-by-case discussion, too personal.",
+      "latency_ms": 485.5,
+      "input_tokens": 220,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "The other extreme is too much case-by-case discussion, too personal.",
+      "latency_ms": 445.5,
+      "input_tokens": 142,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "Um, and then the other extreme is, uh, discussing things case by case, being too, uh, too lenient, too accommodating.",
+      "latency_ms": 472.6,
+      "input_tokens": 198,
+      "output_tokens": 29
+    }
+  },
+  "或者是太，呃soft等等等等。嗯。": {
+    "faithful": {
+      "text": "Or too, uh, soft, and so on and so forth. Um.",
+      "latency_ms": 421.9,
+      "input_tokens": 133,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "Or too soft, and so on.",
+      "latency_ms": 446.6,
+      "input_tokens": 203,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Or too soft, etc.",
+      "latency_ms": 400.6,
+      "input_tokens": 124,
+      "output_tokens": 6
+    }
+  },
+  "我觉得在一个团队管理者的一个呃表现出来的，": {
+    "faithful": {
+      "text": "I think what a team manager demonstrates is, uh,",
+      "latency_ms": 365.3,
+      "input_tokens": 136,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "I think what a team manager shows...",
+      "latency_ms": 357.2,
+      "input_tokens": 203,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "I think what a team manager shows...",
+      "latency_ms": 447.0,
+      "input_tokens": 123,
+      "output_tokens": 8
+    }
+  },
+  "我们可以称之为叫做人设吧。": {
+    "faithful": {
+      "text": "We can call it a persona, I suppose.",
+      "latency_ms": 452.6,
+      "input_tokens": 128,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "We can call it a persona.",
+      "latency_ms": 493.3,
+      "input_tokens": 198,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "We can call it a persona.",
+      "latency_ms": 449.9,
+      "input_tokens": 120,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "We could call it a persona, I suppose.",
+      "latency_ms": 316.5,
+      "input_tokens": 157,
+      "output_tokens": 10
+    }
+  },
+  "嗯。这个人设它是需要有一个特定的人设的。嗯。": {
+    "faithful": {
+      "text": "Um. This persona, it needs to be a specific persona. Um.",
+      "latency_ms": 476.1,
+      "input_tokens": 136,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "So a persona needs to be a specific one.",
+      "latency_ms": 409.4,
+      "input_tokens": 206,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "A persona needs to be specific.",
+      "latency_ms": 356.1,
+      "input_tokens": 130,
+      "output_tokens": 7
+    }
+  },
+  "而在这个特定的人设下，": {
+    "faithful": {
+      "text": "And under this specific persona,",
+      "latency_ms": 464.0,
+      "input_tokens": 131,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "And under this specific persona,",
+      "latency_ms": 398.8,
+      "input_tokens": 200,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Under this persona,",
+      "latency_ms": 417.2,
+      "input_tokens": 119,
+      "output_tokens": 4
+    },
+    "sidecar": {
+      "text": "And within this particular persona,",
+      "latency_ms": 413.7,
+      "input_tokens": 156,
+      "output_tokens": 6
+    }
+  },
+  "呃，我相信他的，呃所有的呃行为表现，": {
+    "faithful": {
+      "text": "Um, I believe that all of his, uh, behaviors and actions,",
+      "latency_ms": 436.0,
+      "input_tokens": 133,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "I believe all his behavior and actions...",
+      "latency_ms": 424.1,
+      "input_tokens": 202,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "I believe all his behavior.",
+      "latency_ms": 482.1,
+      "input_tokens": 125,
+      "output_tokens": 6
+    }
+  },
+  "呃他是要依据一个呃跟那个人设对应的规则体系。": {
+    "faithful": {
+      "text": "Uh, he needs to follow a system of rules that corresponds to that persona.",
+      "latency_ms": 400.7,
+      "input_tokens": 133,
+      "output_tokens": 16
+    },
+    "sidecar": {
+      "text": "Uh, he needs to follow a system of rules that corresponds to that persona.",
+      "latency_ms": 403.1,
+      "input_tokens": 164,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "He must follow a rule system corresponding to that persona.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "明白。": {
+    "faithful": {
+      "text": "Understood.",
+      "latency_ms": 418.6,
+      "input_tokens": 120,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "Understood.",
+      "latency_ms": 320.4,
+      "input_tokens": 192,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Understood.",
+      "latency_ms": 406.5,
+      "input_tokens": 111,
+      "output_tokens": 3
+    }
+  },
+  "OK。那。就是你可能更比起你的soft和harsh来说，": {
+    "faithful": {
+      "text": "OK. So, maybe, more than your soft and harsh approach,",
+      "latency_ms": 409.6,
+      "input_tokens": 130,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "OK. So, maybe, more than your soft and harsh approach,",
+      "latency_ms": 367.9,
+      "input_tokens": 161,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "OK. So, more than soft or harsh, you might be more...",
+      "latency_ms": 376.9,
+      "input_tokens": 138,
+      "output_tokens": 15
+    }
+  },
+  "你更重要的是你这个人设对应的principle和一个consistence的行为。": {
+    "faithful": {
+      "text": "What's more important is the principles corresponding to your persona and consistent behavior.",
+      "latency_ms": 463.3,
+      "input_tokens": 130,
+      "output_tokens": 15
+    },
+    "sidecar": {
+      "text": "What matters more is the principles corresponding to your persona and consistent behavior.",
+      "latency_ms": 488.2,
+      "input_tokens": 161,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "What matters more is the principles behind your persona and consistent behavior.",
+      "latency_ms": 508.0,
+      "input_tokens": 215,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "What matters more is the principles behind your persona and consistent behavior.",
+      "latency_ms": 432.1,
+      "input_tokens": 133,
+      "output_tokens": 13
+    }
+  },
+  "对。": {
+    "faithful": {
+      "text": "Yes.",
+      "latency_ms": 313.5,
+      "input_tokens": 111,
+      "output_tokens": 2
+    },
+    "concise": {
+      "text": "Right.",
+      "latency_ms": 330.1,
+      "input_tokens": 184,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "Yes.",
+      "latency_ms": 623.8,
+      "input_tokens": 110,
+      "output_tokens": 2
+    }
+  },
+  "让你变得 predictable。": {
+    "faithful": {
+      "text": "To make you predictable.",
+      "latency_ms": 404.9,
+      "input_tokens": 113,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Make you predictable.",
+      "latency_ms": 573.3,
+      "input_tokens": 188,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Make you predictable.",
+      "latency_ms": 483.6,
+      "input_tokens": 114,
+      "output_tokens": 4
+    }
+  },
+  "呃，每个人都希望自己的呃这个上级或者上级的上级是一个呃讲道理的、有人情味的，": {
+    "faithful": {
+      "text": "Uh, everyone hopes that their, uh, their supervisor or their supervisor's supervisor is someone who is, uh, reasonable and humane,",
+      "latency_ms": 539.3,
+      "input_tokens": 130,
+      "output_tokens": 27
+    },
+    "sidecar": {
+      "text": "Everyone hopes their supervisor, or their supervisor's supervisor, is someone who is reasonable and humane.",
+      "latency_ms": 478.2,
+      "input_tokens": 170,
+      "output_tokens": 19
+    },
+    "compressed": {
+      "text": "Everyone hopes their supervisor or higher-ups are reasonable and humane,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后嗯，不是说呃今天一个样明天一个样的人。嗯。": {
+    "faithful": {
+      "text": "And, um, not someone who is, uh, one way today and another way tomorrow. Mm.",
+      "latency_ms": 459.1,
+      "input_tokens": 123,
+      "output_tokens": 21
+    },
+    "concise": {
+      "text": "Not someone who's one way today and another way tomorrow.",
+      "latency_ms": 462.9,
+      "input_tokens": 194,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Not someone who changes from day to day.",
+      "latency_ms": 419.2,
+      "input_tokens": 133,
+      "output_tokens": 9
+    }
+  },
+  "所以，呃，我们很多时候是要需要克制自己、训练自己，": {
+    "faithful": {
+      "text": "So, uh, a lot of the time we need to restrain ourselves and train ourselves,",
+      "latency_ms": 407.1,
+      "input_tokens": 130,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "So we often need to restrain and train ourselves.",
+      "latency_ms": 437.3,
+      "input_tokens": 196,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "So we often need to restrain and train ourselves.",
+      "latency_ms": 418.7,
+      "input_tokens": 130,
+      "output_tokens": 10
+    },
+    "sidecar": {
+      "text": "So, uh, a lot of the time we need to restrain ourselves and train ourselves,",
+      "latency_ms": 428.8,
+      "input_tokens": 161,
+      "output_tokens": 18
+    }
+  },
+  "成为一个呃那样的人。": {
+    "faithful": {
+      "text": "to become, uh, that kind of person.",
+      "latency_ms": 458.9,
+      "input_tokens": 121,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Become that kind of person.",
+      "latency_ms": 603.2,
+      "input_tokens": 188,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Become that kind of person.",
+      "latency_ms": 401.9,
+      "input_tokens": 117,
+      "output_tokens": 8
+    }
+  },
+  "嗯。而成为那样的一个人又分成两部分。": {
+    "faithful": {
+      "text": "Mm. And becoming that kind of person is divided into two parts.",
+      "latency_ms": 404.3,
+      "input_tokens": 131,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "And becoming that kind of person has two parts.",
+      "latency_ms": 640.7,
+      "input_tokens": 194,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Becoming that kind of person has two parts.",
+      "latency_ms": 398.2,
+      "input_tokens": 126,
+      "output_tokens": 10
+    }
+  },
+  "好。第一个叫做形成，生成一定的规则。": {
+    "faithful": {
+      "text": "Okay. The first is called formation—generating certain rules.",
+      "latency_ms": 478.0,
+      "input_tokens": 127,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Okay. The first is forming and generating certain rules.",
+      "latency_ms": 475.6,
+      "input_tokens": 194,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "First, forming and generating certain rules.",
+      "latency_ms": 442.1,
+      "input_tokens": 127,
+      "output_tokens": 8
+    }
+  },
+  "嗯。并且不断地调优这个规则。": {
+    "faithful": {
+      "text": "Mm. And continuously optimizing these rules.",
+      "latency_ms": 418.9,
+      "input_tokens": 124,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "And keep refining those rules.",
+      "latency_ms": 399.7,
+      "input_tokens": 192,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "And keep tuning the rules.",
+      "latency_ms": 410.7,
+      "input_tokens": 121,
+      "output_tokens": 6
+    }
+  },
+  "嗯。这个规则的优化目标应该是你自己又舒服，且团队也舒服，": {
+    "faithful": {
+      "text": "Mm. The goal of optimizing these rules should be that you yourself are comfortable, and the team is comfortable too.",
+      "latency_ms": 463.7,
+      "input_tokens": 126,
+      "output_tokens": 23
+    },
+    "concise": {
+      "text": "The goal of optimizing these rules should be that you're comfortable and the team is comfortable too.",
+      "latency_ms": 723.0,
+      "input_tokens": 200,
+      "output_tokens": 19
+    },
+    "compressed": {
+      "text": "The goal of optimizing these rules should be comfort for both you and the team.",
+      "latency_ms": 512.8,
+      "input_tokens": 141,
+      "output_tokens": 16
+    },
+    "sidecar": {
+      "text": "Um, the goal of optimizing these rules should be that you yourself are comfortable, and the team is comfortable too.",
+      "latency_ms": 383.1,
+      "input_tokens": 167,
+      "output_tokens": 23
+    }
+  },
+  "且你能让自己和团队一起呃在这个规则下最大化团队的综合输出能力。": {
+    "faithful": {
+      "text": "And you can enable yourself and the team to maximize the team's overall output capacity under these rules.",
+      "latency_ms": 501.4,
+      "input_tokens": 124,
+      "output_tokens": 20
+    },
+    "sidecar": {
+      "text": "And you can enable yourself and the team together, under these rules, to maximize the team's overall output capacity.",
+      "latency_ms": 389.8,
+      "input_tokens": 165,
+      "output_tokens": 23
+    },
+    "compressed": {
+      "text": "And you can enable yourself and your team to maximize overall output under these rules.",
+      "latency_ms": 421.9,
+      "input_tokens": 142,
+      "output_tokens": 16
+    }
+  },
+  "嗯。OK。所以那个规则需要制定，": {
+    "faithful": {
+      "text": "Mm. OK. So those rules need to be established,",
+      "latency_ms": 455.6,
+      "input_tokens": 116,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "OK, so those rules need to be set.",
+      "latency_ms": 391.5,
+      "input_tokens": 191,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "OK, so those rules need setting.",
+      "latency_ms": 409.4,
+      "input_tokens": 126,
+      "output_tokens": 8
+    }
+  },
+  "并且需要啊这个这个这个去优化。调优，啊。对。": {
+    "faithful": {
+      "text": "And they also need to be optimized. Tuned. Right.",
+      "latency_ms": 658.5,
+      "input_tokens": 124,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "And they need to be optimized and tuned. Right.",
+      "latency_ms": 389.0,
+      "input_tokens": 199,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "And they need optimization and tuning. Right.",
+      "latency_ms": 625.5,
+      "input_tokens": 133,
+      "output_tokens": 9
+    }
+  },
+  "那么包括这个团队里面的一些赏罚分明的原则，": {
+    "faithful": {
+      "text": "That includes the principles of clear rewards and penalties within the team,",
+      "latency_ms": 435.7,
+      "input_tokens": 125,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Including clear reward and penalty principles within the team.",
+      "latency_ms": 428.1,
+      "input_tokens": 196,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Clear reward and penalty principles within the team.",
+      "latency_ms": 491.3,
+      "input_tokens": 128,
+      "output_tokens": 9
+    }
+  },
+  "或者是一些哪怕使命、愿景、价值观的一些口号、一些东西，": {
+    "faithful": {
+      "text": "Or perhaps some slogans, some things like mission, vision, and values,",
+      "latency_ms": 589.4,
+      "input_tokens": 124,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "Or even mission, vision, and values slogans and such.",
+      "latency_ms": 564.4,
+      "input_tokens": 195,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "Or even mission, vision, and values slogans.",
+      "latency_ms": 528.4,
+      "input_tokens": 133,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "Or even slogans—things like mission, vision, and values.",
+      "latency_ms": 425.1,
+      "input_tokens": 158,
+      "output_tokens": 14
+    }
+  },
+  "它可能都属于这个规则的一部分。": {
+    "faithful": {
+      "text": "It may all be part of these rules.",
+      "latency_ms": 379.7,
+      "input_tokens": 118,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It could all be part of these rules.",
+      "latency_ms": 405.3,
+      "input_tokens": 190,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "It may all be part of these rules.",
+      "latency_ms": 401.4,
+      "input_tokens": 122,
+      "output_tokens": 9
+    }
+  },
+  "嗯。包括你自己的一些，哪怕细到一些会议开会的这个日常逻辑，": {
+    "faithful": {
+      "text": "Um, including some of your own, even down to the daily logic of how meetings are run,",
+      "latency_ms": 479.8,
+      "input_tokens": 130,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "Including your own—even down to the daily logic of how meetings run.",
+      "latency_ms": 494.3,
+      "input_tokens": 203,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "Including your own—even the daily logic of how meetings run.",
+      "latency_ms": 427.8,
+      "input_tokens": 138,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "Um, including some of your own—even down to the everyday logic of how meetings are run.",
+      "latency_ms": 438.4,
+      "input_tokens": 168,
+      "output_tokens": 20
+    }
+  },
+  "那大到一些，呃对于不确定事情的这个或者是需要决议事情的讨论原则啊等等等等，": {
+    "faithful": {
+      "text": "And extending to larger things, um, such as the principles for discussing uncertain matters or matters that require a decision, and so on and so forth.",
+      "latency_ms": 590.5,
+      "input_tokens": 133,
+      "output_tokens": 30
+    },
+    "concise": {
+      "text": "And up to bigger things—like principles for discussing uncertain matters or decisions that need to be made, and so on.",
+      "latency_ms": 776.0,
+      "input_tokens": 205,
+      "output_tokens": 24
+    },
+    "compressed": {
+      "text": "And bigger things—like principles for discussing uncertain matters or decisions, and so on.",
+      "latency_ms": 444.8,
+      "input_tokens": 149,
+      "output_tokens": 17
+    },
+    "sidecar": {
+      "text": "And extending to bigger things—uh, such as the principles for discussing uncertain matters or matters that require a decision, and so on and so forth.",
+      "latency_ms": 608.8,
+      "input_tokens": 180,
+      "output_tokens": 30
+    }
+  },
+  "都都都得在这个规则里面。嗯。": {
+    "faithful": {
+      "text": "All of them have to be within these rules. Um.",
+      "latency_ms": 317.9,
+      "input_tokens": 120,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "All of it has to fit within these rules.",
+      "latency_ms": 392.4,
+      "input_tokens": 196,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "All of it must fit these rules.",
+      "latency_ms": 481.8,
+      "input_tokens": 125,
+      "output_tokens": 8
+    }
+  },
+  "然后，嗯，说先说一下，": {
+    "faithful": {
+      "text": "And then, um, let me first say that,",
+      "latency_ms": 652.6,
+      "input_tokens": 59,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "First, let me say,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "嗯，我之前说的这些就是为了让你们了解": {
+    "faithful": {
+      "text": "Um, what I said earlier was just to help you understand.",
+      "latency_ms": 483.9,
+      "input_tokens": 78,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "I said that earlier to help you understand.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是嗯，它有基本的一些什么什么样的功能，": {
+    "faithful": {
+      "text": "Um, it has some basic functions, you know, of some kind.",
+      "latency_ms": 492.2,
+      "input_tokens": 93,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "what basic functions it has,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后嗯，然后这种功能可以对我们现在的systemic risk就是可以解救。": {
+    "faithful": {
+      "text": "And then, um, this kind of function can, for our current systemic risk, can help resolve it.",
+      "latency_ms": 472.1,
+      "input_tokens": 114,
+      "output_tokens": 22
+    },
+    "sidecar": {
+      "text": "And then, um, this kind of function can help address our current systemic risk.",
+      "latency_ms": 841.3,
+      "input_tokens": 154,
+      "output_tokens": 17
+    },
+    "compressed": {
+      "text": "This function can help resolve our current systemic risk.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "嗯，说，呃，说的systemic risk就是说是di，undiversifiable risk，": {
+    "faithful": {
+      "text": "Um, so, what I'm saying is that systemic risk means, um, it's di-, undiversifiable risk.",
+      "latency_ms": 470.1,
+      "input_tokens": 139,
+      "output_tokens": 25
+    },
+    "sidecar": {
+      "text": "Um, so when we say systemic risk, we mean undiversifiable risk.",
+      "latency_ms": 491.6,
+      "input_tokens": 172,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "Systemic risk refers to undiversifiable risk.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "因为在金融上来说": {
+    "faithful": {
+      "text": "Because in financial terms,",
+      "latency_ms": 596.5,
+      "input_tokens": 125,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Because financially speaking,",
+      "latency_ms": 321.7,
+      "input_tokens": 200,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Financially speaking,",
+      "latency_ms": 557.4,
+      "input_tokens": 114,
+      "output_tokens": 5
+    }
+  },
+  "它有，嗯，我们平时金融管理呀，": {
+    "faithful": {
+      "text": "It has, um, our usual financial management,",
+      "latency_ms": 438.9,
+      "input_tokens": 131,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "It has—in our day-to-day financial management—",
+      "latency_ms": 424.2,
+      "input_tokens": 206,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "It has—in our daily financial management—",
+      "latency_ms": 428.4,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "然后呃，portfolio manage呀，": {
+    "faithful": {
+      "text": "And then, um, portfolio management,",
+      "latency_ms": 368.5,
+      "input_tokens": 124,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "And, uh, portfolio management—",
+      "latency_ms": 639.5,
+      "input_tokens": 201,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "And portfolio management—",
+      "latency_ms": 400.5,
+      "input_tokens": 120,
+      "output_tokens": 4
+    }
+  },
+  "呃可以管理的risk都叫呃，可以是diversifiable的risk。": {
+    "faithful": {
+      "text": "Uh, any risk that can be managed is called, uh, it can be a diversifiable risk.",
+      "latency_ms": 511.5,
+      "input_tokens": 131,
+      "output_tokens": 21
+    },
+    "concise": {
+      "text": "Any risk that can be managed is a diversifiable risk.",
+      "latency_ms": 384.1,
+      "input_tokens": 206,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Any manageable risk is a diversifiable risk.",
+      "latency_ms": 875.7,
+      "input_tokens": 133,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "Uh, any risk that can be managed is what we call a diversifiable risk.",
+      "latency_ms": 340.8,
+      "input_tokens": 164,
+      "output_tokens": 17
+    }
+  },
+  "然后剩下的叫系统，系统风险，": {
+    "faithful": {
+      "text": "And then what's left is called systematic, systematic risk.",
+      "latency_ms": 399.6,
+      "input_tokens": 127,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "And the rest is called systemic risk.",
+      "latency_ms": 481.0,
+      "input_tokens": 198,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "And the rest is systemic risk.",
+      "latency_ms": 350.9,
+      "input_tokens": 122,
+      "output_tokens": 7
+    }
+  },
+  "就是我们是没有办法的，然后，就在传统金融市场里面是没有办法的。": {
+    "faithful": {
+      "text": "So there's nothing we can do about it, and in traditional financial markets, there's nothing we can do about it either.",
+      "latency_ms": 479.8,
+      "input_tokens": 130,
+      "output_tokens": 26
+    },
+    "sidecar": {
+      "text": "So there's nothing we can do about it, and in traditional financial markets, there's no way to address it.",
+      "latency_ms": 481.5,
+      "input_tokens": 170,
+      "output_tokens": 24
+    },
+    "compressed": {
+      "text": "There's nothing we can do about it in traditional financial markets.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后嗯，呃，这里说一个，一个例子就是用来用来说明，": {
+    "faithful": {
+      "text": "And then, um, uh, here's an example, an example that's used to illustrate,",
+      "latency_ms": 515.3,
+      "input_tokens": 129,
+      "output_tokens": 20
+    },
+    "sidecar": {
+      "text": "Then, um, here's an example—one that's meant to illustrate—",
+      "latency_ms": 352.5,
+      "input_tokens": 168,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "Here's an example to illustrate this.",
+      "latency_ms": 445.4,
+      "input_tokens": 134,
+      "output_tokens": 8
+    }
+  },
+  "嗯，呃，这种系统风险，": {
+    "faithful": {
+      "text": "Um, uh, this kind of systematic risk,",
+      "latency_ms": 408.6,
+      "input_tokens": 122,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Systemic risk—",
+      "latency_ms": 378.8,
+      "input_tokens": 194,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "This systemic risk,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "它除了除了政治，": {
+    "faithful": {
+      "text": "Apart from politics,",
+      "latency_ms": 386.6,
+      "input_tokens": 123,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "Besides politics,",
+      "latency_ms": 487.2,
+      "input_tokens": 189,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "Besides politics,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "还有一些自然的一些呃就是无可避免的原因之外，": {
+    "faithful": {
+      "text": "And apart from some natural, uh, unavoidable reasons,",
+      "latency_ms": 414.7,
+      "input_tokens": 126,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "And beyond some natural, unavoidable factors,",
+      "latency_ms": 585.3,
+      "input_tokens": 194,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "beyond unavoidable natural factors,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "它，你为什么会存在这种系统风险？": {
+    "faithful": {
+      "text": "Why does this kind of systemic risk exist?",
+      "latency_ms": 502.1,
+      "input_tokens": 126,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Why does this systemic risk exist?",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "所谓系统风险，": {
+    "faithful": {
+      "text": "what is called systemic risk,",
+      "latency_ms": 518.7,
+      "input_tokens": 120,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "So-called systemic risk—",
+      "latency_ms": 521.0,
+      "input_tokens": 195,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "So-called systemic risk—",
+      "latency_ms": 342.5,
+      "input_tokens": 115,
+      "output_tokens": 5
+    }
+  },
+  "它就是整个市场的一种，呃，一种失败，": {
+    "faithful": {
+      "text": "It is a kind of, uh, a kind of failure of the entire market,",
+      "latency_ms": 429.6,
+      "input_tokens": 122,
+      "output_tokens": 17
+    },
+    "concise": {
+      "text": "It's a failure of the entire market.",
+      "latency_ms": 536.3,
+      "input_tokens": 200,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "It's a market-wide failure.",
+      "latency_ms": 378.9,
+      "input_tokens": 125,
+      "output_tokens": 7
+    }
+  },
+  "就是嗯，呃，一，然后，但但是除了自然和政治原因之外，": {
+    "faithful": {
+      "text": "Um, first, but apart from natural and political reasons,",
+      "latency_ms": 454.2,
+      "input_tokens": 130,
+      "output_tokens": 12
+    },
+    "sidecar": {
+      "text": "Um, first, and then—but apart from natural and political reasons,",
+      "latency_ms": 578.3,
+      "input_tokens": 170,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "But besides natural and political reasons,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "其实很大的原因就是人的behaviour。": {
+    "faithful": {
+      "text": "Actually, a major reason is human behavior.",
+      "latency_ms": 398.3,
+      "input_tokens": 121,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "Actually, a big reason is human behavior.",
+      "latency_ms": 493.0,
+      "input_tokens": 197,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "A big reason is human behavior.",
+      "latency_ms": 490.8,
+      "input_tokens": 123,
+      "output_tokens": 7
+    }
+  },
+  "然后，嗯，啊，比如说呃，": {
+    "faithful": {
+      "text": "Then, um, ah, for example, uh,",
+      "latency_ms": 412.2,
+      "input_tokens": 123,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "For example,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "在二零零八年这个Bear raid的时候": {
+    "faithful": {
+      "text": "During the Bear raid in 2008,",
+      "latency_ms": 372.3,
+      "input_tokens": 127,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "During the 2008 Bear raid,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是，嗯，其实所有都都起源于，呃，一个叫Bear Stern的这个asset management的公司，": {
+    "faithful": {
+      "text": "That is, um, actually it all originated from, uh, a company called Bear Stearns, this asset management company,",
+      "latency_ms": 515.9,
+      "input_tokens": 142,
+      "output_tokens": 25
+    },
+    "sidecar": {
+      "text": "That is, um, actually it all originated from, uh, Bear Stearns, an asset management company.",
+      "latency_ms": 498.8,
+      "input_tokens": 187,
+      "output_tokens": 22
+    },
+    "compressed": {
+      "text": "It all originated from an asset management company called Bear Stearns,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后，嗯，呃，它，呃，有trader，trader manipulate它们它们的呃，它们的股价，": {
+    "faithful": {
+      "text": "And then, um, uh, there were traders, traders who manipulated, uh, their, their stock prices,",
+      "latency_ms": 469.1,
+      "input_tokens": 142,
+      "output_tokens": 23
+    },
+    "sidecar": {
+      "text": "And then, um, there are traders who manipulate their stock prices.",
+      "latency_ms": 773.9,
+      "input_tokens": 184,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Traders manipulated their stock prices,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "因为这个公司它就嗯赌了很多在，呃，这个叫呃mortgage backed security呃，": {
+    "faithful": {
+      "text": "Because this company had, um, bet a lot on, uh, what are called, uh, mortgage-backed securities, uh,",
+      "latency_ms": 498.0,
+      "input_tokens": 138,
+      "output_tokens": 26
+    },
+    "sidecar": {
+      "text": "Because this company, um, bet heavily on, uh, what are called, uh, mortgage-backed securities.",
+      "latency_ms": 525.7,
+      "input_tokens": 183,
+      "output_tokens": 22
+    },
+    "compressed": {
+      "text": "Because the company bet heavily on mortgage-backed securities,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "mortgage security，它就是asset backed security的一种。": {
+    "faithful": {
+      "text": "Mortgage securities are a type of asset-backed security.",
+      "latency_ms": 283.1,
+      "input_tokens": 126,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "Mortgage securities are a type of asset-backed security.",
+      "latency_ms": 307.7,
+      "input_tokens": 201,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Mortgage securities are a type of asset-backed security.",
+      "latency_ms": 387.8,
+      "input_tokens": 124,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "Mortgage securities are a type of asset-backed security.",
+      "latency_ms": 408.2,
+      "input_tokens": 149,
+      "output_tokens": 11
+    }
+  },
+  "嗯，这是一种就是可以很好操控，很好manipulate的一种金融产品，": {
+    "faithful": {
+      "text": "Um, this is a kind of financial product that can be very easily manipulated, very easily manipulated,",
+      "latency_ms": 560.4,
+      "input_tokens": 131,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "It's a financial product that's very easy to manipulate.",
+      "latency_ms": 359.0,
+      "input_tokens": 206,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "It's a financial product that's easy to manipulate.",
+      "latency_ms": 354.9,
+      "input_tokens": 134,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "Um, this is a type of financial product that can be very easily manipulated.",
+      "latency_ms": 493.4,
+      "input_tokens": 159,
+      "output_tokens": 16
+    }
+  },
+  "它本身其实不是高风险的，": {
+    "faithful": {
+      "text": "It itself is actually not high-risk,",
+      "latency_ms": 500.1,
+      "input_tokens": 120,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "It's not inherently high-risk.",
+      "latency_ms": 384.9,
+      "input_tokens": 196,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "It's not inherently high-risk.",
+      "latency_ms": 439.6,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "就是现在很多人一提到这种像这种structure的这种finance的东西，": {
+    "faithful": {
+      "text": "Nowadays, when many people mention this kind of structured finance stuff,",
+      "latency_ms": 579.4,
+      "input_tokens": 121,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "Now many people, when they hear about structured finance,",
+      "latency_ms": 449.0,
+      "input_tokens": 196,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Now many people, when they hear about structured finance,",
+      "latency_ms": 473.1,
+      "input_tokens": 130,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "Nowadays, when many people mention this kind of structured finance,",
+      "latency_ms": 415.2,
+      "input_tokens": 156,
+      "output_tokens": 13
+    }
+  },
+  "都都觉得这种是高高风险的产品，": {
+    "faithful": {
+      "text": "Everyone feels that these are high-risk products.",
+      "latency_ms": 453.0,
+      "input_tokens": 114,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "Everyone thinks these are high-risk products.",
+      "latency_ms": 348.4,
+      "input_tokens": 191,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Everyone thinks these are high-risk products.",
+      "latency_ms": 373.1,
+      "input_tokens": 122,
+      "output_tokens": 8
+    }
+  },
+  "但其实不是，": {
+    "faithful": {
+      "text": "But actually, it's not.",
+      "latency_ms": 401.7,
+      "input_tokens": 105,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "But actually, no.",
+      "latency_ms": 319.9,
+      "input_tokens": 185,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "But no.",
+      "latency_ms": 380.7,
+      "input_tokens": 114,
+      "output_tokens": 3
+    }
+  },
+  "它的诞生其实就是为了减低风险，": {
+    "faithful": {
+      "text": "Its very birth was actually to reduce risk.",
+      "latency_ms": 402.6,
+      "input_tokens": 113,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It was created to reduce risk.",
+      "latency_ms": 479.7,
+      "input_tokens": 190,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "It was created to reduce risk.",
+      "latency_ms": 487.0,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "就是提高呃，金融产品的credit rate，cre，": {
+    "faithful": {
+      "text": "It's to improve, uh, the credit rating of financial products, cre—",
+      "latency_ms": 511.7,
+      "input_tokens": 120,
+      "output_tokens": 16
+    },
+    "sidecar": {
+      "text": "It's to improve, uh, the credit rating of financial products, the credit rating.",
+      "latency_ms": 846.4,
+      "input_tokens": 153,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "to raise the credit rating of financial products, cre—",
+      "latency_ms": 394.4,
+      "input_tokens": 200,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "to raise financial products' credit ratings,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "呃，所以，所以说其实，": {
+    "faithful": {
+      "text": "Uh, so, so actually,",
+      "latency_ms": 397.0,
+      "input_tokens": 117,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "So, actually,",
+      "latency_ms": 366.3,
+      "input_tokens": 193,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "So,",
+      "latency_ms": 403.0,
+      "input_tokens": 117,
+      "output_tokens": 2
+    }
+  },
+  "嗯之所以之之所以就是嗯，别人就是大众会对这种金融产品有种高风险的印象，": {
+    "faithful": {
+      "text": "Um, the reason why, the reason why is that, um, the general public has this impression that these financial products are high-risk.",
+      "latency_ms": 551.7,
+      "input_tokens": 133,
+      "output_tokens": 28
+    },
+    "sidecar": {
+      "text": "Um, the reason is that the public has this impression that these financial products are high-risk.",
+      "latency_ms": 398.5,
+      "input_tokens": 177,
+      "output_tokens": 19
+    },
+    "compressed": {
+      "text": "The reason the public views these financial products as high-risk,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "呃，主要都是因为，": {
+    "faithful": {
+      "text": "Uh, it's mainly because,",
+      "latency_ms": 530.9,
+      "input_tokens": 121,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Mainly because...",
+      "latency_ms": 297.3,
+      "input_tokens": 196,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Mainly because...",
+      "latency_ms": 305.0,
+      "input_tokens": 116,
+      "output_tokens": 4
+    }
+  },
+  "嗯，就是呃，市场上的一些manipulation，一些非常有效的manipulation，": {
+    "faithful": {
+      "text": "Um, it's just that, uh, some manipulation in the market, some very effective manipulation,",
+      "latency_ms": 574.2,
+      "input_tokens": 134,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "Some manipulation in the market—very effective manipulation.",
+      "latency_ms": 307.8,
+      "input_tokens": 209,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Market manipulation—very effective manipulation.",
+      "latency_ms": 330.9,
+      "input_tokens": 134,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "Um, it's just that, uh, some manipulation in the market, some very effective manipulation,",
+      "latency_ms": 415.3,
+      "input_tokens": 171,
+      "output_tokens": 20
+    }
+  },
+  "然后在这个这个例子里面呢，": {
+    "faithful": {
+      "text": "And then in this example,",
+      "latency_ms": 334.5,
+      "input_tokens": 119,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "And in this example,",
+      "latency_ms": 339.7,
+      "input_tokens": 192,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "In this example,",
+      "latency_ms": 413.1,
+      "input_tokens": 118,
+      "output_tokens": 4
+    }
+  },
+  "嗯这个首，首先是呃，这个mortgage backed呃asset，": {
+    "faithful": {
+      "text": "Um, this first, first of all, um, this mortgage-backed, uh, asset,",
+      "latency_ms": 636.7,
+      "input_tokens": 126,
+      "output_tokens": 19
+    },
+    "sidecar": {
+      "text": "Um, first of all, uh, this mortgage-backed asset,",
+      "latency_ms": 435.1,
+      "input_tokens": 163,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "First, this mortgage-backed asset,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "它有很高，就是在在零八年那个金融危机之前": {
+    "faithful": {
+      "text": "It was very high, just before the 2008 financial crisis.",
+      "latency_ms": 368.0,
+      "input_tokens": 128,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Before the 2008 financial crisis, it was high.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "它其实一直都有很很高的那个那个，那个credit，那个，那个信用分，就是评信用评级。": {
+    "faithful": {
+      "text": "It actually always had a very high, uh, that, that credit, that, that credit score, I mean the credit rating.",
+      "latency_ms": 641.3,
+      "input_tokens": 141,
+      "output_tokens": 27
+    },
+    "sidecar": {
+      "text": "It actually always had a very high credit rating—I mean, its credit score.",
+      "latency_ms": 529.2,
+      "input_tokens": 184,
+      "output_tokens": 17
+    },
+    "compressed": {
+      "text": "It always had a very high credit rating.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "嗯，因为因为这种，这种类别的金融产品它是叫呃bankruptcy remote，": {
+    "faithful": {
+      "text": "Um, because this, this type of financial product is called, uh, bankruptcy remote,",
+      "latency_ms": 487.1,
+      "input_tokens": 139,
+      "output_tokens": 18
+    },
+    "sidecar": {
+      "text": "Um, because this category of financial product is called, uh, bankruptcy remote,",
+      "latency_ms": 624.9,
+      "input_tokens": 168,
+      "output_tokens": 16
+    },
+    "compressed": {
+      "text": "Because this financial product is called bankruptcy remote,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是呃比如说这个公司，你，你有这个嗯，你呃你发售了这个产品，": {
+    "faithful": {
+      "text": "So, for example, with this company, you, you have this, um, you, uh, you issued this product,",
+      "latency_ms": 502.7,
+      "input_tokens": 135,
+      "output_tokens": 26
+    },
+    "sidecar": {
+      "text": "So, for example, with this company—you, you have this, um, you, uh, you issued this product.",
+      "latency_ms": 596.6,
+      "input_tokens": 174,
+      "output_tokens": 26
+    },
+    "compressed": {
+      "text": "For example, if a company issues this product,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "但是，但是就算你，你公司自己倒闭了，": {
+    "faithful": {
+      "text": "But even if your company itself goes bankrupt,",
+      "latency_ms": 400.7,
+      "input_tokens": 130,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "But even if your company goes bankrupt,",
+      "latency_ms": 439.9,
+      "input_tokens": 127,
+      "output_tokens": 8
+    }
+  },
+  "嗯，就是，嗯，就是，是不会影响这个产品的，": {
+    "faithful": {
+      "text": "Um, so, um, it won't affect this product.",
+      "latency_ms": 328.1,
+      "input_tokens": 129,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "It won't affect this product.",
+      "latency_ms": 367.3,
+      "input_tokens": 215,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "It won't affect the product.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "因为因为，": {
+    "faithful": {
+      "text": "Because, because,",
+      "latency_ms": 360.8,
+      "input_tokens": 122,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "Because...",
+      "latency_ms": 321.5,
+      "input_tokens": 197,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "Because...",
+      "latency_ms": 289.3,
+      "input_tokens": 111,
+      "output_tokens": 2
+    }
+  },
+  "呃，只要是这个产品的之前的它的collateral呃的公司，嗯就是还没有倒闭，": {
+    "faithful": {
+      "text": "Uh, as long as the company that previously provided the collateral for this product, um, hasn't gone bankrupt yet,",
+      "latency_ms": 546.2,
+      "input_tokens": 138,
+      "output_tokens": 24
+    },
+    "sidecar": {
+      "text": "Uh, as long as the company that previously provided the collateral for this product, um, hasn't gone bankrupt yet,",
+      "latency_ms": 630.2,
+      "input_tokens": 180,
+      "output_tokens": 24
+    },
+    "compressed": {
+      "text": "As long as the company providing its collateral hasn't gone bankrupt,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是它们的营营业状况还是好的，": {
+    "faithful": {
+      "text": "Their business condition is still good,",
+      "latency_ms": 399.0,
+      "input_tokens": 121,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Their business is still doing well.",
+      "latency_ms": 314.7,
+      "input_tokens": 202,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Their business is still good.",
+      "latency_ms": 376.4,
+      "input_tokens": 121,
+      "output_tokens": 6
+    }
+  },
+  "然后嗯这个这个还是，它它还是，就算你的公司倒闭了，": {
+    "faithful": {
+      "text": "And then, um, this, this still, it still, even if your company goes bankrupt,",
+      "latency_ms": 496.1,
+      "input_tokens": 128,
+      "output_tokens": 20
+    },
+    "sidecar": {
+      "text": "And then, um, this still—it still—even if your company goes bankrupt,",
+      "latency_ms": 468.5,
+      "input_tokens": 166,
+      "output_tokens": 18
+    },
+    "compressed": {
+      "text": "even if your company goes bankrupt,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "你发行了这种这种债券，": {
+    "faithful": {
+      "text": "You issued this kind of bond,",
+      "latency_ms": 383.9,
+      "input_tokens": 120,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "You issued this kind of bond,",
+      "latency_ms": 687.9,
+      "input_tokens": 198,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "You issued this bond,",
+      "latency_ms": 315.9,
+      "input_tokens": 120,
+      "output_tokens": 5
+    }
+  },
+  "比如说，": {
+    "faithful": {
+      "text": "For example,",
+      "latency_ms": 393.6,
+      "input_tokens": 114,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "For example,",
+      "latency_ms": 400.3,
+      "input_tokens": 192,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "For example,",
+      "latency_ms": 488.6,
+      "input_tokens": 111,
+      "output_tokens": 3
+    }
+  },
+  "嗯，它你你你的债券还是可以正常运行的，": {
+    "faithful": {
+      "text": "Um, your, your, your bonds can still operate normally,",
+      "latency_ms": 499.8,
+      "input_tokens": 125,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "your bonds can still operate normally,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "就是它的评级也不会受到影响。": {
+    "faithful": {
+      "text": "That is, its rating won't be affected either.",
+      "latency_ms": 412.8,
+      "input_tokens": 122,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "Its rating won't be affected either.",
+      "latency_ms": 309.9,
+      "input_tokens": 196,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Its rating won't be affected either.",
+      "latency_ms": 379.4,
+      "input_tokens": 120,
+      "output_tokens": 8
+    }
+  },
+  "嗯，然后呃，总的来说就是，": {
+    "faithful": {
+      "text": "Um, and then, uh, overall, it's just that,",
+      "latency_ms": 444.9,
+      "input_tokens": 126,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Overall,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "嗯，这个呃，呃，开始的时候，": {
+    "faithful": {
+      "text": "Um, this, uh, uh, at the beginning,",
+      "latency_ms": 428.4,
+      "input_tokens": 130,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "At the beginning,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "呃，这些trader就发现了这个房市的就是不对劲的地方。": {
+    "faithful": {
+      "text": "Uh, these traders discovered something off about the housing market.",
+      "latency_ms": 510.5,
+      "input_tokens": 137,
+      "output_tokens": 12
+    },
+    "sidecar": {
+      "text": "Uh, these traders spotted something off about the housing market.",
+      "latency_ms": 396.0,
+      "input_tokens": 167,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Traders spotted something off in the housing market.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "但是呃，": {
+    "faithful": {
+      "text": "But, uh,",
+      "latency_ms": 442.4,
+      "input_tokens": 121,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "But, uh,",
+      "latency_ms": 337.8,
+      "input_tokens": 196,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "But,",
+      "latency_ms": 352.5,
+      "input_tokens": 113,
+      "output_tokens": 2
+    }
+  },
+  "即使是房市不对劲的时候，": {
+    "faithful": {
+      "text": "Even when something was off with the housing market,",
+      "latency_ms": 498.8,
+      "input_tokens": 125,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Even when the housing market was off,",
+      "latency_ms": 748.1,
+      "input_tokens": 201,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Even when the housing market was off,",
+      "latency_ms": 410.9,
+      "input_tokens": 120,
+      "output_tokens": 8
+    }
+  },
+  "呃这个嗯，这个mortgage，呃，这个bond它的评分还是很高，": {
+    "faithful": {
+      "text": "Um, this, uh, this mortgage, uh, this bond, its rating is still very high,",
+      "latency_ms": 460.5,
+      "input_tokens": 135,
+      "output_tokens": 21
+    },
+    "sidecar": {
+      "text": "Um, this mortgage bond's rating is still very high.",
+      "latency_ms": 504.4,
+      "input_tokens": 173,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "this mortgage bond still has a very high rating,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "所以就没有人，就是大呃大大部分人都没注意到这一点。": {
+    "faithful": {
+      "text": "So no one—I mean, most people didn't notice this.",
+      "latency_ms": 490.7,
+      "input_tokens": 132,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "So no one—I mean, most people didn't notice this.",
+      "latency_ms": 366.7,
+      "input_tokens": 163,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "So most people didn't notice this.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "但是就被有些trader就发现了，": {
+    "faithful": {
+      "text": "But some traders did notice it.",
+      "latency_ms": 413.7,
+      "input_tokens": 125,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "But some traders spotted it.",
+      "latency_ms": 323.1,
+      "input_tokens": 201,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "But some traders spotted it.",
+      "latency_ms": 390.8,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "然后他们就想manipulate。": {
+    "faithful": {
+      "text": "And then they wanted to manipulate it.",
+      "latency_ms": 455.1,
+      "input_tokens": 127,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "And they wanted to manipulate it.",
+      "latency_ms": 415.3,
+      "input_tokens": 201,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "And they wanted to manipulate it.",
+      "latency_ms": 418.4,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "然后后来后来证明他们的manipulate也成功了嘛。": {
+    "faithful": {
+      "text": "And later, later it turned out that their manipulation was successful too.",
+      "latency_ms": 398.7,
+      "input_tokens": 130,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "And later it proved their manipulation succeeded.",
+      "latency_ms": 418.4,
+      "input_tokens": 209,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Later, their manipulation proved successful.",
+      "latency_ms": 396.8,
+      "input_tokens": 126,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "And later, it turned out that their manipulation did succeed.",
+      "latency_ms": 314.2,
+      "input_tokens": 157,
+      "output_tokens": 12
+    }
+  },
+  "但其实嗯，这一系列它只是一种，嗯，一种，每每一个阶段就是它是，嗯每个阶段就是呃，它的decision making都是based on assumption，": {
+    "faithful": {
+      "text": "But actually, um, this whole series is just a kind of, um, a kind of—at each stage, it's, um, at each stage, um, its decision-making is all based on assumptions.",
+      "latency_ms": 682.9,
+      "input_tokens": 146,
+      "output_tokens": 44
+    },
+    "sidecar": {
+      "text": "But actually, this whole process is just—at each stage, its decision-making is based on assumptions.",
+      "latency_ms": 477.6,
+      "input_tokens": 208,
+      "output_tokens": 21
+    },
+    "compressed": {
+      "text": "But in fact, at each stage, its decision-making is based on assumptions.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "然后这种assumption呢，它就嗯被 manipulate了，": {
+    "faithful": {
+      "text": "And then this assumption, um, it gets manipulated,",
+      "latency_ms": 455.0,
+      "input_tokens": 131,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "And this assumption got manipulated.",
+      "latency_ms": 349.1,
+      "input_tokens": 204,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "And this assumption was manipulated.",
+      "latency_ms": 423.5,
+      "input_tokens": 124,
+      "output_tokens": 6
+    },
+    "sidecar": {
+      "text": "And then this assumption was, um, manipulated,",
+      "latency_ms": 452.8,
+      "input_tokens": 149,
+      "output_tokens": 10
+    }
+  },
+  "然后其实等于说它这就是一种信息的扭曲。": {
+    "faithful": {
+      "text": "And then, in effect, this is just a kind of distortion of information.",
+      "latency_ms": 383.7,
+      "input_tokens": 130,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "So really, this is just a distortion of information.",
+      "latency_ms": 329.3,
+      "input_tokens": 199,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "This is essentially a distortion of information.",
+      "latency_ms": 475.7,
+      "input_tokens": 127,
+      "output_tokens": 8
+    }
+  },
+  "你拿他也没办法。": {
+    "faithful": {
+      "text": "There's nothing you can do about him.",
+      "latency_ms": 529.0,
+      "input_tokens": 57,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "You can do nothing about him.",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "那版权到底是什么，": {
+    "faithful": {
+      "text": "So what exactly is copyright?",
+      "latency_ms": 530.0,
+      "input_tokens": 72,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "So what is copyright?",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "啊，咱们今天说，": {
+    "faithful": {
+      "text": "Ah, today let's talk about,",
+      "latency_ms": 351.5,
+      "input_tokens": 80,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Today, let's talk about...",
+      "latency_ms": 617.9,
+      "input_tokens": 155,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Today, let's discuss...",
+      "latency_ms": 440.1,
+      "input_tokens": 119,
+      "output_tokens": 6
+    }
+  },
+  "啊， AIGC生成的东西到底有没有侵犯版权，": {
+    "faithful": {
+      "text": "Ah, does content generated by AIGC actually infringe copyright?",
+      "latency_ms": 406.2,
+      "input_tokens": 94,
+      "output_tokens": 14
+    },
+    "sidecar": {
+      "text": "Ah, does content generated by AIGC actually infringe copyright?",
+      "latency_ms": 465.8,
+      "input_tokens": 127,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Does AIGC-generated content infringe copyright?",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "版权到底是什么。": {
+    "faithful": {
+      "text": "What exactly is copyright?",
+      "latency_ms": 386.6,
+      "input_tokens": 99,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "What exactly is copyright?",
+      "latency_ms": 383.7,
+      "input_tokens": 172,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "What is copyright?",
+      "latency_ms": 369.0,
+      "input_tokens": 114,
+      "output_tokens": 4
+    }
+  },
+  "啊这个最简单的说法儿叫copyright，": {
+    "faithful": {
+      "text": "Ah, the simplest way to put it is called copyright.",
+      "latency_ms": 437.6,
+      "input_tokens": 109,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "The simplest way to put it is \"copyright.\"",
+      "latency_ms": 470.6,
+      "input_tokens": 181,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "The simplest term is \"copyright.\"",
+      "latency_ms": 489.0,
+      "input_tokens": 124,
+      "output_tokens": 7
+    }
+  },
+  "啊，copyright实际上就是你去复制这个东西的权利。": {
+    "faithful": {
+      "text": "Ah, copyright is actually the right to copy this thing.",
+      "latency_ms": 406.2,
+      "input_tokens": 123,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Copyright is basically the right to copy something.",
+      "latency_ms": 376.0,
+      "input_tokens": 190,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Copyright is the right to copy something.",
+      "latency_ms": 409.2,
+      "input_tokens": 125,
+      "output_tokens": 8
+    },
+    "sidecar": {
+      "text": "Ah, copyright is actually the right to copy something.",
+      "latency_ms": 582.1,
+      "input_tokens": 153,
+      "output_tokens": 11
+    }
+  },
+  "对吧？这个是最早其实是在英国那边儿开始出来的，啊英国那边儿出来的东西呢，": {
+    "faithful": {
+      "text": "Right? This actually first emerged over in Britain, and, ah, the things that came out of Britain,",
+      "latency_ms": 645.8,
+      "input_tokens": 134,
+      "output_tokens": 22
+    },
+    "sidecar": {
+      "text": "Right? This actually first emerged in Britain, and, ah, what came out of Britain—",
+      "latency_ms": 523.5,
+      "input_tokens": 174,
+      "output_tokens": 19
+    },
+    "compressed": {
+      "text": "Right? This first started in Britain, and what came from Britain,",
+      "latency_ms": 460.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "出了一本书我到底可以印多少册，": {
+    "faithful": {
+      "text": "When I publish a book, how many copies can I actually print?",
+      "latency_ms": 516.2,
+      "input_tokens": 122,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "After publishing a book, how many copies can I actually print?",
+      "latency_ms": 459.3,
+      "input_tokens": 192,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "After publishing a book, how many copies can I print?",
+      "latency_ms": 325.2,
+      "input_tokens": 128,
+      "output_tokens": 12
+    },
+    "sidecar": {
+      "text": "When I publish a book, how many copies am I actually allowed to print?",
+      "latency_ms": 558.7,
+      "input_tokens": 154,
+      "output_tokens": 16
+    }
+  },
+  "啊，这个东西实际上叫版权。": {
+    "faithful": {
+      "text": "Ah, this thing is actually called copyright.",
+      "latency_ms": 433.5,
+      "input_tokens": 120,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "This is actually called copyright.",
+      "latency_ms": 402.1,
+      "input_tokens": 191,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "This is called copyright.",
+      "latency_ms": 379.4,
+      "input_tokens": 119,
+      "output_tokens": 5
+    }
+  },
+  "然后为什么要有这个印多少册呢，": {
+    "faithful": {
+      "text": "And then why is there this limit on how many copies can be printed?",
+      "latency_ms": 476.0,
+      "input_tokens": 122,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "So why limit the number of copies printed?",
+      "latency_ms": 344.6,
+      "input_tokens": 193,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Why limit the print run?",
+      "latency_ms": 508.3,
+      "input_tokens": 124,
+      "output_tokens": 6
+    }
+  },
+  "因为大家要从这个印的册数里头要跟这个作者分钱，": {
+    "faithful": {
+      "text": "Because everyone has to share the money with the author based on the number of copies printed.",
+      "latency_ms": 433.0,
+      "input_tokens": 130,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "Because people have to split the money with the author based on the number of copies printed.",
+      "latency_ms": 390.3,
+      "input_tokens": 202,
+      "output_tokens": 18
+    },
+    "compressed": {
+      "text": "Because people must split the money with the author based on copies printed.",
+      "latency_ms": 470.9,
+      "input_tokens": 140,
+      "output_tokens": 14
+    }
+  },
+  "啊，那个钱叫版税，": {
+    "faithful": {
+      "text": "Ah, that money is called royalties.",
+      "latency_ms": 782.4,
+      "input_tokens": 116,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "That money is called royalties.",
+      "latency_ms": 477.4,
+      "input_tokens": 192,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "That money is called royalties.",
+      "latency_ms": 381.6,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "啊，比如说啊，": {
+    "faithful": {
+      "text": "For example,",
+      "latency_ms": 366.1,
+      "input_tokens": 113,
+      "output_tokens": 3
+    },
+    "concise": {
+      "text": "For example,",
+      "latency_ms": 284.5,
+      "input_tokens": 188,
+      "output_tokens": 3
+    },
+    "compressed": {
+      "text": "For example,",
+      "latency_ms": 370.4,
+      "input_tokens": 114,
+      "output_tokens": 3
+    }
+  },
+  "你每卖掉一本书，": {
+    "faithful": {
+      "text": "Every time you sell a book,",
+      "latency_ms": 417.0,
+      "input_tokens": 113,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Every time you sell a book,",
+      "latency_ms": 466.4,
+      "input_tokens": 188,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Each book you sell,",
+      "latency_ms": 407.7,
+      "input_tokens": 118,
+      "output_tokens": 5
+    },
+    "sidecar": {
+      "text": "Every time you sell a copy of a book,",
+      "latency_ms": 546.4,
+      "input_tokens": 138,
+      "output_tokens": 10
+    }
+  },
+  "然后这个作者分百分之十，假设吧，啊，咱们分百分之十，": {
+    "faithful": {
+      "text": "And then the author gets ten percent, let's say, ah, let's say we give ten percent,",
+      "latency_ms": 416.1,
+      "input_tokens": 128,
+      "output_tokens": 22
+    },
+    "concise": {
+      "text": "And the author gets ten percent—let's say we split ten percent.",
+      "latency_ms": 345.4,
+      "input_tokens": 201,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "And the author gets ten percent—say we split ten percent.",
+      "latency_ms": 392.2,
+      "input_tokens": 138,
+      "output_tokens": 13
+    },
+    "sidecar": {
+      "text": "And then the author gets ten percent—let's say, ah, let's say we give ten percent.",
+      "latency_ms": 466.3,
+      "input_tokens": 168,
+      "output_tokens": 22
+    }
+  },
+  "那么这就叫版税。": {
+    "faithful": {
+      "text": "And that is called royalties.",
+      "latency_ms": 518.7,
+      "input_tokens": 122,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "So that's called royalties.",
+      "latency_ms": 464.5,
+      "input_tokens": 191,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "That's called royalties.",
+      "latency_ms": 371.9,
+      "input_tokens": 118,
+      "output_tokens": 5
+    }
+  },
+  "这个但是你要是想分到这笔税，": {
+    "faithful": {
+      "text": "But if you want to get a share of this tax,",
+      "latency_ms": 386.7,
+      "input_tokens": 124,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "But if you want a share of this tax money,",
+      "latency_ms": 546.3,
+      "input_tokens": 194,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "But to get a share of this tax money,",
+      "latency_ms": 397.2,
+      "input_tokens": 126,
+      "output_tokens": 10
+    }
+  },
+  "你必须要知道你到底印了多少本儿，对吧？": {
+    "faithful": {
+      "text": "You have to know exactly how many copies you printed, right?",
+      "latency_ms": 429.7,
+      "input_tokens": 131,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "You have to know exactly how many copies you printed, right?",
+      "latency_ms": 609.2,
+      "input_tokens": 198,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "You have to know how many copies you printed, right?",
+      "latency_ms": 502.7,
+      "input_tokens": 130,
+      "output_tokens": 12
+    }
+  },
+  "啊，这个是啊，最早的版权是干这个事的。": {
+    "faithful": {
+      "text": "Ah, this is, uh, what copyright originally did.",
+      "latency_ms": 539.7,
+      "input_tokens": 130,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "This is what copyright originally did.",
+      "latency_ms": 427.0,
+      "input_tokens": 201,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "This is what copyright originally did.",
+      "latency_ms": 371.3,
+      "input_tokens": 125,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "Ah, this is, um, what copyright originally did.",
+      "latency_ms": 583.8,
+      "input_tokens": 161,
+      "output_tokens": 12
+    }
+  },
+  "然后另外一个跟版权很新的东很像的东西是什么呢？": {
+    "faithful": {
+      "text": "And then what is another thing that is very similar to copyright?",
+      "latency_ms": 488.1,
+      "input_tokens": 130,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "And what's another thing very similar to copyright?",
+      "latency_ms": 475.0,
+      "input_tokens": 200,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "And what else is very similar to copyright?",
+      "latency_ms": 364.1,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "是专利。": {
+    "faithful": {
+      "text": "It's patents.",
+      "latency_ms": 338.7,
+      "input_tokens": 117,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "It's patents.",
+      "latency_ms": 700.8,
+      "input_tokens": 191,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "It's a patent.",
+      "latency_ms": 417.3,
+      "input_tokens": 113,
+      "output_tokens": 5
+    }
+  },
+  "那么专利的产生的目的是什么呢？": {
+    "faithful": {
+      "text": "So what is the purpose behind the creation of patents?",
+      "latency_ms": 440.2,
+      "input_tokens": 123,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "So what was the purpose of patents?",
+      "latency_ms": 398.8,
+      "input_tokens": 196,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "What was the purpose of patents?",
+      "latency_ms": 352.3,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "不是为了保护专利发明人啊，": {
+    "faithful": {
+      "text": "It's not to protect the patent inventors,",
+      "latency_ms": 542.3,
+      "input_tokens": 118,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It wasn't to protect patent inventors.",
+      "latency_ms": 441.1,
+      "input_tokens": 194,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "It wasn't to protect patent inventors.",
+      "latency_ms": 429.1,
+      "input_tokens": 120,
+      "output_tokens": 8
+    }
+  },
+  "这个你说啊，专利的目的是为了保护专利发明人，": {
+    "faithful": {
+      "text": "You see, the purpose of patents is to protect patent inventors,",
+      "latency_ms": 574.8,
+      "input_tokens": 123,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "You say the purpose of patents is to protect inventors—",
+      "latency_ms": 491.1,
+      "input_tokens": 198,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "You say patents exist to protect inventors—",
+      "latency_ms": 446.8,
+      "input_tokens": 128,
+      "output_tokens": 8
+    },
+    "sidecar": {
+      "text": "You said that the purpose of patents is to protect patent inventors.",
+      "latency_ms": 415.4,
+      "input_tokens": 154,
+      "output_tokens": 13
+    }
+  },
+  "是为了让这个呃那个减少竞争，": {
+    "faithful": {
+      "text": "It's to, uh, reduce competition,",
+      "latency_ms": 504.3,
+      "input_tokens": 117,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It was to reduce competition.",
+      "latency_ms": 330.7,
+      "input_tokens": 192,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "To reduce competition.",
+      "latency_ms": 357.3,
+      "input_tokens": 120,
+      "output_tokens": 4
+    }
+  },
+  "不是这样儿啊。": {
+    "faithful": {
+      "text": "That's not how it is.",
+      "latency_ms": 548.2,
+      "input_tokens": 117,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "That's not how it is.",
+      "latency_ms": 434.3,
+      "input_tokens": 189,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "That's not it.",
+      "latency_ms": 497.2,
+      "input_tokens": 118,
+      "output_tokens": 5
+    }
+  },
+  "专利，专利产生的目的是，": {
+    "faithful": {
+      "text": "Patents—the purpose behind the creation of patents is,",
+      "latency_ms": 569.7,
+      "input_tokens": 120,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Patents—the purpose of patents was—",
+      "latency_ms": 444.3,
+      "input_tokens": 191,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Patents—their purpose was—",
+      "latency_ms": 487.7,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "这个啊，公开，啊，专利产生的目的是公开，": {
+    "faithful": {
+      "text": "This, uh, disclosure—the purpose of patents is disclosure.",
+      "latency_ms": 400.7,
+      "input_tokens": 126,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Disclosure. The purpose of patents was disclosure.",
+      "latency_ms": 547.8,
+      "input_tokens": 200,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Disclosure. Patents exist to disclose.",
+      "latency_ms": 326.2,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "让大家不要重复造轮子，对吧？": {
+    "faithful": {
+      "text": "To prevent everyone from reinventing the wheel, right?",
+      "latency_ms": 432.7,
+      "input_tokens": 125,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "So people don't reinvent the wheel, right?",
+      "latency_ms": 420.3,
+      "input_tokens": 198,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "So people don't reinvent the wheel, right?",
+      "latency_ms": 519.8,
+      "input_tokens": 125,
+      "output_tokens": 10
+    }
+  },
+  "你发明了东西以后我就不用再发明了，": {
+    "faithful": {
+      "text": "Once you've invented something, I don't have to invent it again.",
+      "latency_ms": 506.4,
+      "input_tokens": 126,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "Once you invent something, I don't have to reinvent it.",
+      "latency_ms": 414.9,
+      "input_tokens": 198,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "Once you invent something, I don't have to.",
+      "latency_ms": 449.8,
+      "input_tokens": 130,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "Once you've invented something, I don't have to reinvent it.",
+      "latency_ms": 513.5,
+      "input_tokens": 157,
+      "output_tokens": 14
+    }
+  },
+  "我我就可以看到你的专利文档，": {
+    "faithful": {
+      "text": "I can see your patent document,",
+      "latency_ms": 382.2,
+      "input_tokens": 121,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "I can see your patent document,",
+      "latency_ms": 436.5,
+      "input_tokens": 197,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "I can see your patent document.",
+      "latency_ms": 402.3,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "我就知道你东西怎么做的了，": {
+    "faithful": {
+      "text": "Then I know how you made it,",
+      "latency_ms": 446.1,
+      "input_tokens": 119,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Now I know how you made it.",
+      "latency_ms": 455.6,
+      "input_tokens": 197,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Now I know how you made it.",
+      "latency_ms": 335.1,
+      "input_tokens": 121,
+      "output_tokens": 8
+    }
+  },
+  "啊，但是我在用的时候我要拿上你那儿去授权去，对吧？": {
+    "faithful": {
+      "text": "Ah, but when I use it, I have to go to you to get a license, right?",
+      "latency_ms": 417.7,
+      "input_tokens": 131,
+      "output_tokens": 21
+    },
+    "concise": {
+      "text": "But when I use it, I have to go to you for a license, right?",
+      "latency_ms": 449.6,
+      "input_tokens": 209,
+      "output_tokens": 18
+    },
+    "compressed": {
+      "text": "But when I use it, I have to go to you for authorization, right?",
+      "latency_ms": 400.7,
+      "input_tokens": 141,
+      "output_tokens": 17
+    },
+    "sidecar": {
+      "text": "Ah, but when I use it, I have to go to you for authorization, right?",
+      "latency_ms": 349.2,
+      "input_tokens": 170,
+      "output_tokens": 19
+    }
+  },
+  "然后呢，这个你如果不愿意授权给我，": {
+    "faithful": {
+      "text": "And then, if you're not willing to license it to me,",
+      "latency_ms": 337.4,
+      "input_tokens": 130,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "And if you're not willing to license it to me,",
+      "latency_ms": 371.9,
+      "input_tokens": 204,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "If you won't license it to me,",
+      "latency_ms": 383.6,
+      "input_tokens": 128,
+      "output_tokens": 9
+    }
+  },
+  "我只能是等你这个专利期过了以后再去用，": {
+    "faithful": {
+      "text": "I can only wait until your patent expires before I use it.",
+      "latency_ms": 669.1,
+      "input_tokens": 134,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "I can only wait until your patent expires before using it.",
+      "latency_ms": 411.1,
+      "input_tokens": 207,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "I can only use it after your patent expires.",
+      "latency_ms": 361.4,
+      "input_tokens": 129,
+      "output_tokens": 10
+    }
+  },
+  "但是在这个过程中我不需要再去研发一次了，": {
+    "faithful": {
+      "text": "But in this process, I don't need to develop it all over again.",
+      "latency_ms": 477.4,
+      "input_tokens": 131,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "But in this process, I don't need to develop it again.",
+      "latency_ms": 479.4,
+      "input_tokens": 205,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "But I don't need to develop it again in this process.",
+      "latency_ms": 461.7,
+      "input_tokens": 129,
+      "output_tokens": 13
+    }
+  },
+  "啊，这个是专利产生的目的。": {
+    "faithful": {
+      "text": "Ah, this is the very purpose of patents.",
+      "latency_ms": 469.0,
+      "input_tokens": 129,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "That's the purpose of patents.",
+      "latency_ms": 353.1,
+      "input_tokens": 202,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "That's what patents are for.",
+      "latency_ms": 506.2,
+      "input_tokens": 120,
+      "output_tokens": 7
+    }
+  },
+  "所以呢，": {
+    "faithful": {
+      "text": "So,",
+      "latency_ms": 357.8,
+      "input_tokens": 122,
+      "output_tokens": 2
+    },
+    "concise": {
+      "text": "So,",
+      "latency_ms": 411.1,
+      "input_tokens": 198,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "So,",
+      "latency_ms": 444.7,
+      "input_tokens": 111,
+      "output_tokens": 2
+    }
+  },
+  "甭管是copyright还是这个啊专利呢，": {
+    "faithful": {
+      "text": "Whether it's copyright or patents,",
+      "latency_ms": 413.2,
+      "input_tokens": 131,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Whether it's copyright or patents,",
+      "latency_ms": 317.8,
+      "input_tokens": 207,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Whether copyright or patents,",
+      "latency_ms": 365.1,
+      "input_tokens": 124,
+      "output_tokens": 5
+    }
+  },
+  "其实它最主要的目的都是为了，啊内容的流通啊，": {
+    "faithful": {
+      "text": "Actually, its primary purpose is all about, ah, the circulation of content,",
+      "latency_ms": 616.9,
+      "input_tokens": 128,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "Its main purpose is to facilitate the flow of content.",
+      "latency_ms": 500.3,
+      "input_tokens": 203,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Its main purpose is to facilitate content flow.",
+      "latency_ms": 333.2,
+      "input_tokens": 128,
+      "output_tokens": 9
+    }
+  },
+  "不是为了内容的这个，啊桎梏啊，": {
+    "faithful": {
+      "text": "It's not meant to, ah, shackle content,",
+      "latency_ms": 471.8,
+      "input_tokens": 127,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Not to shackle content.",
+      "latency_ms": 494.0,
+      "input_tokens": 200,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Not to shackle content.",
+      "latency_ms": 390.4,
+      "input_tokens": 123,
+      "output_tokens": 6
+    }
+  },
+  "它是一定要想清楚，啊。": {
+    "faithful": {
+      "text": "It must be thought through clearly, ah.",
+      "latency_ms": 624.7,
+      "input_tokens": 125,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "It has to be thought through clearly.",
+      "latency_ms": 440.7,
+      "input_tokens": 196,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "It must be thought through clearly.",
+      "latency_ms": 488.9,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "那么后面呢，": {
+    "faithful": {
+      "text": "So what comes next?",
+      "latency_ms": 395.3,
+      "input_tokens": 121,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "So what comes next?",
+      "latency_ms": 239.7,
+      "input_tokens": 190,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "And then?",
+      "latency_ms": 427.1,
+      "input_tokens": 115,
+      "output_tokens": 3
+    }
+  },
+  "就是啊到底什么算抄袭？": {
+    "faithful": {
+      "text": "So, what exactly counts as plagiarism?",
+      "latency_ms": 416.3,
+      "input_tokens": 123,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "So what exactly counts as plagiarism?",
+      "latency_ms": 336.6,
+      "input_tokens": 196,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "So what counts as plagiarism?",
+      "latency_ms": 384.8,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "其实刚才我们讲了啊，": {
+    "faithful": {
+      "text": "Actually, as we just discussed,",
+      "latency_ms": 485.4,
+      "input_tokens": 121,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "We just talked about this.",
+      "latency_ms": 675.6,
+      "input_tokens": 192,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "We just covered that.",
+      "latency_ms": 439.6,
+      "input_tokens": 118,
+      "output_tokens": 5
+    }
+  },
+  "就是直接复制肯定算，": {
+    "faithful": {
+      "text": "Direct copying definitely counts.",
+      "latency_ms": 619.3,
+      "input_tokens": 122,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Direct copying definitely counts.",
+      "latency_ms": 449.1,
+      "input_tokens": 193,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Direct copying definitely counts.",
+      "latency_ms": 432.4,
+      "input_tokens": 117,
+      "output_tokens": 5
+    }
+  },
+  "长得像，到底多像算，对吧？": {
+    "faithful": {
+      "text": "How similar does it have to look? Exactly how similar counts, right?",
+      "latency_ms": 454.4,
+      "input_tokens": 124,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "How similar is too similar, right?",
+      "latency_ms": 481.2,
+      "input_tokens": 194,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "How similar is too similar?",
+      "latency_ms": 483.7,
+      "input_tokens": 124,
+      "output_tokens": 6
+    }
+  },
+  "这个其实就属于灰色了。": {
+    "faithful": {
+      "text": "This actually falls into a gray area.",
+      "latency_ms": 423.2,
+      "input_tokens": 118,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "This falls into a gray area.",
+      "latency_ms": 329.8,
+      "input_tokens": 190,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "This is a gray area.",
+      "latency_ms": 349.2,
+      "input_tokens": 120,
+      "output_tokens": 6
+    }
+  },
+  "然后致敬，": {
+    "faithful": {
+      "text": "And then there's homage.",
+      "latency_ms": 430.9,
+      "input_tokens": 115,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "And then, homage—",
+      "latency_ms": 425.1,
+      "input_tokens": 188,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Then, homage—",
+      "latency_ms": 373.7,
+      "input_tokens": 114,
+      "output_tokens": 4
+    }
+  },
+  "因为咱们经常说，": {
+    "faithful": {
+      "text": "Because we often say,",
+      "latency_ms": 458.9,
+      "input_tokens": 115,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Because we often say,",
+      "latency_ms": 494.8,
+      "input_tokens": 192,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Because we often say,",
+      "latency_ms": 555.7,
+      "input_tokens": 116,
+      "output_tokens": 5
+    }
+  },
+  "诶，你这怎么看着跟人那一样呢，对吧？": {
+    "faithful": {
+      "text": "Hey, why does this look just like someone else's? Right?",
+      "latency_ms": 467.3,
+      "input_tokens": 123,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "Hey, why does yours look just like theirs, right?",
+      "latency_ms": 555.2,
+      "input_tokens": 200,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Hey, why does yours look just like theirs?",
+      "latency_ms": 407.0,
+      "input_tokens": 131,
+      "output_tokens": 10
+    }
+  },
+  "我，我向他致敬，对吧？": {
+    "faithful": {
+      "text": "I, I pay homage to him, right?",
+      "latency_ms": 343.8,
+      "input_tokens": 120,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "I pay homage to him, right?",
+      "latency_ms": 389.6,
+      "input_tokens": 195,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "I salute him, right?",
+      "latency_ms": 318.8,
+      "input_tokens": 122,
+      "output_tokens": 6
+    }
+  },
+  "都是这样儿的，": {
+    "faithful": {
+      "text": "It's always like that.",
+      "latency_ms": 406.4,
+      "input_tokens": 121,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "It's always like that.",
+      "latency_ms": 546.3,
+      "input_tokens": 193,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "It's always like that.",
+      "latency_ms": 384.4,
+      "input_tokens": 116,
+      "output_tokens": 6
+    }
+  },
+  "啊，致敬的标准到底在哪儿？": {
+    "faithful": {
+      "text": "So where exactly is the line for homage?",
+      "latency_ms": 427.9,
+      "input_tokens": 127,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "So where exactly is the line for homage?",
+      "latency_ms": 396.3,
+      "input_tokens": 198,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "So where's the line for homage?",
+      "latency_ms": 426.7,
+      "input_tokens": 123,
+      "output_tokens": 8
+    }
+  },
+  "这个事儿呢，其实是比较麻烦的问题。": {
+    "faithful": {
+      "text": "This matter is actually a rather tricky issue.",
+      "latency_ms": 501.2,
+      "input_tokens": 128,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "This is actually a pretty tricky issue.",
+      "latency_ms": 480.3,
+      "input_tokens": 201,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "This is a tricky issue.",
+      "latency_ms": 368.0,
+      "input_tokens": 123,
+      "output_tokens": 6
+    }
+  },
+  "那么在我们去讨论AIGC到底有没有侵犯版权之前，": {
+    "faithful": {
+      "text": "So before we discuss whether AIGC actually infringes copyright,",
+      "latency_ms": 374.1,
+      "input_tokens": 130,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Before we discuss whether AIGC actually infringes copyright,",
+      "latency_ms": 410.5,
+      "input_tokens": 208,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Before we discuss whether AIGC infringes copyright,",
+      "latency_ms": 523.8,
+      "input_tokens": 131,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "So before we discuss whether AIGC actually infringes copyright,",
+      "latency_ms": 365.3,
+      "input_tokens": 164,
+      "output_tokens": 13
+    }
+  },
+  "先让我们把AI删了，": {
+    "faithful": {
+      "text": "First, let's remove AI from the picture,",
+      "latency_ms": 394.3,
+      "input_tokens": 122,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "First, let's remove AI.",
+      "latency_ms": 465.3,
+      "input_tokens": 200,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "First, let's delete AI.",
+      "latency_ms": 367.2,
+      "input_tokens": 120,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "First, let's set AI aside,",
+      "latency_ms": 396.8,
+      "input_tokens": 151,
+      "output_tokens": 8
+    }
+  },
+  "让我们变成人，": {
+    "faithful": {
+      "text": "Let's turn into humans,",
+      "latency_ms": 555.2,
+      "input_tokens": 117,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Let's become human.",
+      "latency_ms": 474.5,
+      "input_tokens": 197,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Let's become human.",
+      "latency_ms": 441.5,
+      "input_tokens": 115,
+      "output_tokens": 5
+    }
+  },
+  "啊比如说这是一个人干了同样的事情，": {
+    "faithful": {
+      "text": "For example, if a person did the same thing,",
+      "latency_ms": 541.3,
+      "input_tokens": 121,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "For example, if a person did the same thing,",
+      "latency_ms": 438.6,
+      "input_tokens": 202,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "For example, if one person did the same thing,",
+      "latency_ms": 396.2,
+      "input_tokens": 125,
+      "output_tokens": 11
+    }
+  },
+  "我们到底是怎么来看待这个问题的，": {
+    "faithful": {
+      "text": "How exactly should we view this issue?",
+      "latency_ms": 635.1,
+      "input_tokens": 121,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "How do we really view this issue?",
+      "latency_ms": 381.6,
+      "input_tokens": 201,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "How do we view this issue?",
+      "latency_ms": 380.2,
+      "input_tokens": 122,
+      "output_tokens": 7
+    }
+  },
+  "啊第一个呢，": {
+    "faithful": {
+      "text": "Um, first of all,",
+      "latency_ms": 346.2,
+      "input_tokens": 117,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "First,",
+      "latency_ms": 416.4,
+      "input_tokens": 198,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "First,",
+      "latency_ms": 463.2,
+      "input_tokens": 112,
+      "output_tokens": 2
+    }
+  },
+  "有人，啊使用了开源代码。": {
+    "faithful": {
+      "text": "Someone, uh, used open-source code.",
+      "latency_ms": 522.0,
+      "input_tokens": 122,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "Someone used open-source code.",
+      "latency_ms": 515.7,
+      "input_tokens": 200,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Someone used open-source code.",
+      "latency_ms": 391.0,
+      "input_tokens": 119,
+      "output_tokens": 6
+    },
+    "sidecar": {
+      "text": "Someone, ah, used open-source code.",
+      "latency_ms": 297.8,
+      "input_tokens": 154,
+      "output_tokens": 9
+    }
+  },
+  "这个呢肯定要遵守这个开源协议，": {
+    "faithful": {
+      "text": "This definitely requires compliance with the open-source license.",
+      "latency_ms": 455.4,
+      "input_tokens": 127,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "This definitely requires complying with the open-source license.",
+      "latency_ms": 451.1,
+      "input_tokens": 201,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "This requires complying with the open-source license.",
+      "latency_ms": 369.2,
+      "input_tokens": 125,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "This definitely requires compliance with the open-source license.",
+      "latency_ms": 394.0,
+      "input_tokens": 156,
+      "output_tokens": 10
+    }
+  },
+  "这个没什么好说的。": {
+    "faithful": {
+      "text": "There's nothing much to say about this.",
+      "latency_ms": 503.0,
+      "input_tokens": 117,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "Nothing more to say about this.",
+      "latency_ms": 319.9,
+      "input_tokens": 193,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Nothing to add.",
+      "latency_ms": 364.0,
+      "input_tokens": 118,
+      "output_tokens": 4
+    }
+  },
+  "但是呢，": {
+    "faithful": {
+      "text": "But, um,",
+      "latency_ms": 447.5,
+      "input_tokens": 114,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "But...",
+      "latency_ms": 396.6,
+      "input_tokens": 192,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "But...",
+      "latency_ms": 635.5,
+      "input_tokens": 111,
+      "output_tokens": 2
+    }
+  },
+  "有人通过学习开源代码，": {
+    "faithful": {
+      "text": "Someone learned from open-source code,",
+      "latency_ms": 403.6,
+      "input_tokens": 118,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Some people learn from open-source code,",
+      "latency_ms": 402.6,
+      "input_tokens": 194,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Some learn from open-source code,",
+      "latency_ms": 367.4,
+      "input_tokens": 119,
+      "output_tokens": 7
+    },
+    "sidecar": {
+      "text": "Someone, by studying open-source code,",
+      "latency_ms": 296.4,
+      "input_tokens": 144,
+      "output_tokens": 8
+    }
+  },
+  "这个自己的这个能力上升了，": {
+    "faithful": {
+      "text": "and their own capability has improved,",
+      "latency_ms": 412.4,
+      "input_tokens": 119,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Their own capability has improved.",
+      "latency_ms": 420.5,
+      "input_tokens": 194,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Their capability has improved.",
+      "latency_ms": 372.8,
+      "input_tokens": 119,
+      "output_tokens": 5
+    }
+  },
+  "然后自己去写了新的应用和系统出来。": {
+    "faithful": {
+      "text": "And then they went and wrote new applications and systems themselves.",
+      "latency_ms": 550.2,
+      "input_tokens": 117,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Then they wrote new applications and systems themselves.",
+      "latency_ms": 591.0,
+      "input_tokens": 194,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Then they wrote new apps and systems themselves.",
+      "latency_ms": 508.8,
+      "input_tokens": 124,
+      "output_tokens": 9
+    }
+  },
+  "然后如果注明了这个向谁致敬呢，": {
+    "faithful": {
+      "text": "And then, if they give credit to whom they're paying tribute to,",
+      "latency_ms": 618.4,
+      "input_tokens": 116,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "And if they credit who they're paying tribute to,",
+      "latency_ms": 462.1,
+      "input_tokens": 192,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "And if they credit who they're honoring,",
+      "latency_ms": 467.8,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "这个实际上是一个谦逊的表现。": {
+    "faithful": {
+      "text": "This is actually a sign of humility.",
+      "latency_ms": 421.0,
+      "input_tokens": 116,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "This is actually a sign of humility.",
+      "latency_ms": 412.4,
+      "input_tokens": 189,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "This is a sign of humility.",
+      "latency_ms": 409.7,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "你不注明呢，": {
+    "faithful": {
+      "text": "If you don't give credit,",
+      "latency_ms": 398.9,
+      "input_tokens": 111,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "If you don't give credit,",
+      "latency_ms": 475.5,
+      "input_tokens": 189,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "If you don't credit,",
+      "latency_ms": 604.8,
+      "input_tokens": 117,
+      "output_tokens": 6
+    }
+  },
+  "也没什么问题，对吧？": {
+    "faithful": {
+      "text": "And there's nothing wrong with that, right?",
+      "latency_ms": 449.1,
+      "input_tokens": 115,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "No problem either, right?",
+      "latency_ms": 442.1,
+      "input_tokens": 192,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "No problem, right?",
+      "latency_ms": 374.8,
+      "input_tokens": 117,
+      "output_tokens": 5
+    }
+  },
+  "这是人，啊，我们对人的要求，": {
+    "faithful": {
+      "text": "This is about people—ah, our expectations of people,",
+      "latency_ms": 509.1,
+      "input_tokens": 120,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "This is about people. Our requirements for people—",
+      "latency_ms": 466.6,
+      "input_tokens": 197,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "This is about people—our requirements for them—",
+      "latency_ms": 457.6,
+      "input_tokens": 125,
+      "output_tokens": 10
+    }
+  },
+  "你可以这个，因为你既然开源嘛，": {
+    "faithful": {
+      "text": "You can do this, because since it's open source,",
+      "latency_ms": 506.4,
+      "input_tokens": 123,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "You can do this because it's open source.",
+      "latency_ms": 392.5,
+      "input_tokens": 195,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "You can do this since it's open source.",
+      "latency_ms": 417.9,
+      "input_tokens": 124,
+      "output_tokens": 10
+    }
+  },
+  "那个代码是可以给人看的。": {
+    "faithful": {
+      "text": "That code can be shown to people.",
+      "latency_ms": 330.9,
+      "input_tokens": 121,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "The code can be shown to people.",
+      "latency_ms": 356.5,
+      "input_tokens": 195,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "The code can be shown to people.",
+      "latency_ms": 446.9,
+      "input_tokens": 120,
+      "output_tokens": 8
+    }
+  },
+  "啊，那我就可以通过来学习这个代码，": {
+    "faithful": {
+      "text": "Ah, then I can learn this code by going through it,",
+      "latency_ms": 435.8,
+      "input_tokens": 126,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "So I can learn the code from it.",
+      "latency_ms": 433.2,
+      "input_tokens": 203,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "So I can learn the code from it.",
+      "latency_ms": 401.4,
+      "input_tokens": 125,
+      "output_tokens": 9
+    }
+  },
+  "啊，我看完了以后整个重写这事儿行不行？": {
+    "faithful": {
+      "text": "After I've finished reading it, is it okay to just rewrite the whole thing?",
+      "latency_ms": 542.3,
+      "input_tokens": 129,
+      "output_tokens": 17
+    },
+    "concise": {
+      "text": "After reviewing it, can I just rewrite the whole thing?",
+      "latency_ms": 375.3,
+      "input_tokens": 206,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "After reviewing it, can I just rewrite the whole thing?",
+      "latency_ms": 400.0,
+      "input_tokens": 130,
+      "output_tokens": 12
+    }
+  },
+  "大家肯定对这种方式还是比较敬佩的，": {
+    "faithful": {
+      "text": "Everyone must still have a fair amount of respect for this approach,",
+      "latency_ms": 531.1,
+      "input_tokens": 123,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Everyone surely respects this approach.",
+      "latency_ms": 397.8,
+      "input_tokens": 200,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Everyone respects this approach.",
+      "latency_ms": 394.3,
+      "input_tokens": 120,
+      "output_tokens": 5
+    }
+  },
+  "不会说你看完了人家代码你重写，对吧，": {
+    "faithful": {
+      "text": "It's not like you can just read someone's code and then rewrite it, right?",
+      "latency_ms": 466.3,
+      "input_tokens": 125,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "You wouldn't review someone's code and then rewrite it, right?",
+      "latency_ms": 414.9,
+      "input_tokens": 200,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "You wouldn't review someone's code and then rewrite it, right?",
+      "latency_ms": 420.3,
+      "input_tokens": 132,
+      "output_tokens": 14
+    }
+  },
+  "然后你就觉得这抄袭了，": {
+    "faithful": {
+      "text": "And then you feel like that's plagiarism,",
+      "latency_ms": 451.5,
+      "input_tokens": 119,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "And then you think that's plagiarism.",
+      "latency_ms": 477.1,
+      "input_tokens": 196,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Then you think it's plagiarism.",
+      "latency_ms": 529.4,
+      "input_tokens": 121,
+      "output_tokens": 7
+    }
+  },
+  "或者说就这个啊不行了对吧？": {
+    "faithful": {
+      "text": "Or, like, this one just won't work anymore, right?",
+      "latency_ms": 453.6,
+      "input_tokens": 121,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "Or, in other words, this one just won't work, right?",
+      "latency_ms": 425.2,
+      "input_tokens": 195,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "Or this one won't work, right?",
+      "latency_ms": 457.5,
+      "input_tokens": 129,
+      "output_tokens": 9
+    }
+  },
+  "这个一般不会有这样儿的问题。": {
+    "faithful": {
+      "text": "This generally won't have that kind of problem.",
+      "latency_ms": 435.1,
+      "input_tokens": 122,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "This generally won't be an issue.",
+      "latency_ms": 406.0,
+      "input_tokens": 195,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "This generally won't be an issue.",
+      "latency_ms": 368.0,
+      "input_tokens": 121,
+      "output_tokens": 8
+    }
+  },
+  "那么第二个，": {
+    "faithful": {
+      "text": "So the second one,",
+      "latency_ms": 381.4,
+      "input_tokens": 118,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "Second,",
+      "latency_ms": 364.4,
+      "input_tokens": 191,
+      "output_tokens": 2
+    },
+    "compressed": {
+      "text": "Second,",
+      "latency_ms": 684.5,
+      "input_tokens": 111,
+      "output_tokens": 2
+    }
+  },
+  "啊，这个如果一个人跑去博物馆临摹去了，": {
+    "faithful": {
+      "text": "Ah, so if someone goes to a museum to copy the paintings,",
+      "latency_ms": 546.7,
+      "input_tokens": 129,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "If someone goes to a museum to copy a painting,",
+      "latency_ms": 552.2,
+      "input_tokens": 200,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "If someone goes to a museum to copy a painting,",
+      "latency_ms": 493.0,
+      "input_tokens": 128,
+      "output_tokens": 11
+    }
+  },
+  "啊，我我到了博物馆啊，": {
+    "faithful": {
+      "text": "Ah, I, I got to the museum, ah,",
+      "latency_ms": 462.6,
+      "input_tokens": 125,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "I got to the museum,",
+      "latency_ms": 398.1,
+      "input_tokens": 198,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "I reached the museum,",
+      "latency_ms": 435.4,
+      "input_tokens": 120,
+      "output_tokens": 5
+    }
+  },
+  "坐在卢浮宫，": {
+    "faithful": {
+      "text": "sitting in the Louvre,",
+      "latency_ms": 380.5,
+      "input_tokens": 126,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Sitting in the Louvre,",
+      "latency_ms": 377.3,
+      "input_tokens": 197,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Sitting in the Louvre,",
+      "latency_ms": 426.8,
+      "input_tokens": 116,
+      "output_tokens": 6
+    },
+    "sidecar": {
+      "text": "Sitting in the Louvre,",
+      "latency_ms": 399.3,
+      "input_tokens": 150,
+      "output_tokens": 6
+    }
+  },
+  "或者坐在哪儿，": {
+    "faithful": {
+      "text": "Or sitting somewhere,",
+      "latency_ms": 342.3,
+      "input_tokens": 126,
+      "output_tokens": 4
+    },
+    "concise": {
+      "text": "Or sitting somewhere,",
+      "latency_ms": 469.6,
+      "input_tokens": 195,
+      "output_tokens": 4
+    },
+    "compressed": {
+      "text": "Or sitting somewhere,",
+      "latency_ms": 430.3,
+      "input_tokens": 114,
+      "output_tokens": 4
+    }
+  },
+  "然后呢看人家画的画儿，画得很漂亮，": {
+    "faithful": {
+      "text": "And then you look at the paintings others have done, and they're really beautifully painted.",
+      "latency_ms": 444.9,
+      "input_tokens": 131,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "Then you look at their paintings—they're beautiful.",
+      "latency_ms": 434.2,
+      "input_tokens": 203,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Then look at their paintings—so beautiful.",
+      "latency_ms": 761.4,
+      "input_tokens": 129,
+      "output_tokens": 9
+    }
+  },
+  "然后呢，我坐在底下临摹一幅，": {
+    "faithful": {
+      "text": "And then, I sit down there and copy a painting,",
+      "latency_ms": 512.3,
+      "input_tokens": 126,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Then I sit there copying a painting.",
+      "latency_ms": 471.7,
+      "input_tokens": 200,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Then I sit below, copying a painting.",
+      "latency_ms": 486.8,
+      "input_tokens": 124,
+      "output_tokens": 9
+    }
+  },
+  "这个事儿算侵权吗？": {
+    "faithful": {
+      "text": "Does this count as copyright infringement?",
+      "latency_ms": 415.4,
+      "input_tokens": 121,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Does this count as infringement?",
+      "latency_ms": 550.5,
+      "input_tokens": 195,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Is this infringement?",
+      "latency_ms": 514.6,
+      "input_tokens": 118,
+      "output_tokens": 4
+    }
+  },
+  "哪怕说我把这个临摹的作品，这个写上自己的买名字，": {
+    "faithful": {
+      "text": "Even if I put my own name on this copied work,",
+      "latency_ms": 434.0,
+      "input_tokens": 123,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Even if I put my own name on this copied work,",
+      "latency_ms": 557.9,
+      "input_tokens": 202,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Even if I put my own name on this copied work,",
+      "latency_ms": 388.2,
+      "input_tokens": 132,
+      "output_tokens": 12
+    },
+    "sidecar": {
+      "text": "Even if I put my own name on this copied work,",
+      "latency_ms": 466.0,
+      "input_tokens": 154,
+      "output_tokens": 12
+    }
+  },
+  "然后把它卖掉，": {
+    "faithful": {
+      "text": "And then sell it,",
+      "latency_ms": 537.8,
+      "input_tokens": 116,
+      "output_tokens": 5
+    },
+    "concise": {
+      "text": "And then sell it.",
+      "latency_ms": 384.2,
+      "input_tokens": 193,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "Then sell it.",
+      "latency_ms": 287.4,
+      "input_tokens": 115,
+      "output_tokens": 4
+    }
+  },
+  "然后这个事儿算侵权吗？": {
+    "faithful": {
+      "text": "So does this count as copyright infringement?",
+      "latency_ms": 320.2,
+      "input_tokens": 119,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "So, is this infringement?",
+      "latency_ms": 526.9,
+      "input_tokens": 195,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Is this infringement?",
+      "latency_ms": 481.3,
+      "input_tokens": 119,
+      "output_tokens": 4
+    }
+  },
+  "当然你不能把它写上原来的名字啊，": {
+    "faithful": {
+      "text": "Of course, you can't put the original artist's name on it.",
+      "latency_ms": 371.0,
+      "input_tokens": 118,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "Of course, you can't put the original artist's name on it.",
+      "latency_ms": 375.8,
+      "input_tokens": 196,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "Of course, you can't put the original name on it.",
+      "latency_ms": 455.1,
+      "input_tokens": 129,
+      "output_tokens": 13
+    }
+  },
+  "比如说我画画了个蒙娜丽莎，": {
+    "faithful": {
+      "text": "For example, if I paint a Mona Lisa,",
+      "latency_ms": 486.0,
+      "input_tokens": 121,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "For example, I painted a Mona Lisa.",
+      "latency_ms": 405.9,
+      "input_tokens": 199,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "For example, I painted a Mona Lisa.",
+      "latency_ms": 407.2,
+      "input_tokens": 123,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "For example, if I paint a copy of the Mona Lisa,",
+      "latency_ms": 447.9,
+      "input_tokens": 151,
+      "output_tokens": 13
+    }
+  },
+  "然后我说这是达芬奇画的，对吧？": {
+    "faithful": {
+      "text": "And then I say this was painted by Da Vinci, right?",
+      "latency_ms": 598.5,
+      "input_tokens": 125,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Then I say this was painted by Da Vinci, right?",
+      "latency_ms": 435.2,
+      "input_tokens": 202,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Then I say Da Vinci painted this, right?",
+      "latency_ms": 452.2,
+      "input_tokens": 128,
+      "output_tokens": 10
+    },
+    "sidecar": {
+      "text": "And then I say this was painted by Da Vinci, right?",
+      "latency_ms": 512.9,
+      "input_tokens": 160,
+      "output_tokens": 13
+    }
+  },
+  "那个叫造假，": {
+    "faithful": {
+      "text": "That's called forgery.",
+      "latency_ms": 455.6,
+      "input_tokens": 121,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "That's called forgery.",
+      "latency_ms": 374.6,
+      "input_tokens": 197,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "That's forgery.",
+      "latency_ms": 462.9,
+      "input_tokens": 116,
+      "output_tokens": 5
+    }
+  },
+  "就还是写上我自己的名字啊，": {
+    "faithful": {
+      "text": "I'd still just put my own name on it.",
+      "latency_ms": 441.3,
+      "input_tokens": 126,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "I'd still put my own name on it.",
+      "latency_ms": 556.3,
+      "input_tokens": 202,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "I'd still use my own name.",
+      "latency_ms": 400.8,
+      "input_tokens": 124,
+      "output_tokens": 8
+    }
+  },
+  "这是啊老范画的蒙娜丽莎，": {
+    "faithful": {
+      "text": "This is the Mona Lisa painted by Lao Fan,",
+      "latency_ms": 501.4,
+      "input_tokens": 129,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "This is the Mona Lisa painted by Lao Fan.",
+      "latency_ms": 454.9,
+      "input_tokens": 205,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "This is Lao Fan's Mona Lisa.",
+      "latency_ms": 448.8,
+      "input_tokens": 125,
+      "output_tokens": 8
+    },
+    "sidecar": {
+      "text": "This is the Mona Lisa painted by Lao Fan.",
+      "latency_ms": 421.3,
+      "input_tokens": 159,
+      "output_tokens": 10
+    }
+  },
+  "然后这个，当然咱画的不好看了。": {
+    "faithful": {
+      "text": "And then this, of course, mine doesn't look as good.",
+      "latency_ms": 442.2,
+      "input_tokens": 131,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "And of course, mine doesn't look as good.",
+      "latency_ms": 391.7,
+      "input_tokens": 206,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "And of course, mine looks worse.",
+      "latency_ms": 375.6,
+      "input_tokens": 126,
+      "output_tokens": 8
+    }
+  },
+  "然后呢，这个呃署上名字，": {
+    "faithful": {
+      "text": "And then, uh, you sign your name on it,",
+      "latency_ms": 525.4,
+      "input_tokens": 131,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Then, sign your name on it.",
+      "latency_ms": 410.0,
+      "input_tokens": 207,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Then sign your name on it.",
+      "latency_ms": 455.3,
+      "input_tokens": 123,
+      "output_tokens": 7
+    }
+  },
+  "然后某年某月某日我临摹的，": {
+    "faithful": {
+      "text": "And then, on such-and-such a date, I copied it.",
+      "latency_ms": 435.6,
+      "input_tokens": 136,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "And on a certain date, I copied it.",
+      "latency_ms": 502.5,
+      "input_tokens": 210,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "Then one day I copied it.",
+      "latency_ms": 349.5,
+      "input_tokens": 128,
+      "output_tokens": 7
+    }
+  },
+  "这个画儿也可以卖钱啊，": {
+    "faithful": {
+      "text": "This painting can also be sold for money,",
+      "latency_ms": 337.5,
+      "input_tokens": 135,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "This painting can also sell for money.",
+      "latency_ms": 414.9,
+      "input_tokens": 207,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "This painting can also be sold for money.",
+      "latency_ms": 350.3,
+      "input_tokens": 122,
+      "output_tokens": 9
+    }
+  },
+  "这事算不算侵权呢？": {
+    "faithful": {
+      "text": "Does this count as infringement?",
+      "latency_ms": 422.4,
+      "input_tokens": 130,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Does this count as infringement?",
+      "latency_ms": 377.9,
+      "input_tokens": 202,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Does this count as infringement?",
+      "latency_ms": 322.6,
+      "input_tokens": 118,
+      "output_tokens": 6
+    }
+  },
+  "啊，这个事它其实也不算，对吧？": {
+    "faithful": {
+      "text": "Ah, this actually doesn't really count, right?",
+      "latency_ms": 539.7,
+      "input_tokens": 131,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "This doesn't really count, right?",
+      "latency_ms": 526.6,
+      "input_tokens": 205,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "Doesn't really count, right?",
+      "latency_ms": 518.0,
+      "input_tokens": 124,
+      "output_tokens": 8
+    }
+  },
+  "我们对这种方式，啊，也是比较宽容地说啊，": {
+    "faithful": {
+      "text": "We are, ah, relatively tolerant of this approach, so to speak.",
+      "latency_ms": 557.2,
+      "input_tokens": 132,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "We're fairly lenient about this approach.",
+      "latency_ms": 360.7,
+      "input_tokens": 203,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "We're fairly lenient about this approach.",
+      "latency_ms": 550.5,
+      "input_tokens": 126,
+      "output_tokens": 9
+    }
+  },
+  "这个人呃很努力地去向大师学习去了。对吧？": {
+    "faithful": {
+      "text": "This person, uh, worked very hard to learn from the masters. Right?",
+      "latency_ms": 473.4,
+      "input_tokens": 131,
+      "output_tokens": 16
+    },
+    "concise": {
+      "text": "This person worked really hard to learn from the masters, right?",
+      "latency_ms": 431.3,
+      "input_tokens": 202,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "This person worked hard to learn from the masters, right?",
+      "latency_ms": 438.7,
+      "input_tokens": 131,
+      "output_tokens": 12
+    }
+  },
+  "那你说我这个达芬奇已经过世很久了吧？": {
+    "faithful": {
+      "text": "So you're saying this Da Vinci of mine has been dead for a long time now, right?",
+      "latency_ms": 529.7,
+      "input_tokens": 127,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "So, Da Vinci has been dead for a long time now, right?",
+      "latency_ms": 545.1,
+      "input_tokens": 201,
+      "output_tokens": 15
+    },
+    "compressed": {
+      "text": "So Da Vinci's been dead a long time, right?",
+      "latency_ms": 421.3,
+      "input_tokens": 133,
+      "output_tokens": 12
+    },
+    "sidecar": {
+      "text": "So, you're saying Da Vinci has been dead for a long time now, right?",
+      "latency_ms": 354.4,
+      "input_tokens": 170,
+      "output_tokens": 18
+    }
+  },
+  "我临摹一个现在还活着人的这个图画行不行呢？": {
+    "faithful": {
+      "text": "Can I copy a painting by someone who's still alive?",
+      "latency_ms": 449.1,
+      "input_tokens": 130,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Can I copy a painting by someone who's still alive?",
+      "latency_ms": 472.3,
+      "input_tokens": 202,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "Can I copy a living person's painting?",
+      "latency_ms": 392.1,
+      "input_tokens": 131,
+      "output_tokens": 9
+    }
+  },
+  "其实也行吧，也没有说怎么就不行对吧？": {
+    "faithful": {
+      "text": "Actually, that works too, right? It's not like anyone said it's not allowed, right?",
+      "latency_ms": 452.5,
+      "input_tokens": 127,
+      "output_tokens": 21
+    },
+    "concise": {
+      "text": "Actually, that works too—nothing says it can't, right?",
+      "latency_ms": 506.2,
+      "input_tokens": 200,
+      "output_tokens": 14
+    },
+    "compressed": {
+      "text": "Actually, that works too—nothing says it can't.",
+      "latency_ms": 663.2,
+      "input_tokens": 131,
+      "output_tokens": 12
+    }
+  },
+  "这个其实也没有什么问题。": {
+    "faithful": {
+      "text": "Actually, there's no problem with that either.",
+      "latency_ms": 433.2,
+      "input_tokens": 123,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "That's actually not a problem either.",
+      "latency_ms": 349.6,
+      "input_tokens": 197,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "That's not a problem either.",
+      "latency_ms": 403.8,
+      "input_tokens": 119,
+      "output_tokens": 7
+    }
+  },
+  "那么按照某个特定的风格重新创作算什么呢？": {
+    "faithful": {
+      "text": "So what does it count as when you recreate something in a particular style?",
+      "latency_ms": 513.1,
+      "input_tokens": 127,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "So what does recreating in a specific style count as?",
+      "latency_ms": 428.6,
+      "input_tokens": 201,
+      "output_tokens": 12
+    },
+    "compressed": {
+      "text": "So what counts as recreating in a specific style?",
+      "latency_ms": 481.9,
+      "input_tokens": 128,
+      "output_tokens": 11
+    }
+  },
+  "就像刚才我讲的啊，": {
+    "faithful": {
+      "text": "Just like I said earlier,",
+      "latency_ms": 348.0,
+      "input_tokens": 119,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "As I just said,",
+      "latency_ms": 418.5,
+      "input_tokens": 198,
+      "output_tokens": 5
+    },
+    "compressed": {
+      "text": "As I just said,",
+      "latency_ms": 395.9,
+      "input_tokens": 117,
+      "output_tokens": 5
+    }
+  },
+  "我按照这个宫崎骏的风格又重画了一幅画。": {
+    "faithful": {
+      "text": "I redrew another painting in this Miyazaki style.",
+      "latency_ms": 514.0,
+      "input_tokens": 128,
+      "output_tokens": 11
+    },
+    "concise": {
+      "text": "I redrew a painting in Miyazaki's style.",
+      "latency_ms": 410.4,
+      "input_tokens": 209,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "I redrew a painting in Miyazaki's style.",
+      "latency_ms": 354.4,
+      "input_tokens": 131,
+      "output_tokens": 11
+    },
+    "sidecar": {
+      "text": "I redrew another picture in Miyazaki's style.",
+      "latency_ms": 499.0,
+      "input_tokens": 157,
+      "output_tokens": 11
+    }
+  },
+  "这个事儿算抄袭吗？": {
+    "faithful": {
+      "text": "Does this count as plagiarism?",
+      "latency_ms": 499.9,
+      "input_tokens": 117,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Does this count as plagiarism?",
+      "latency_ms": 402.7,
+      "input_tokens": 200,
+      "output_tokens": 6
+    },
+    "compressed": {
+      "text": "Is this plagiarism?",
+      "latency_ms": 354.1,
+      "input_tokens": 118,
+      "output_tokens": 4
+    }
+  },
+  "啊，或者说这个风格它本身能够注册成专利，": {
+    "faithful": {
+      "text": "Ah, or can this style itself be registered as a patent,",
+      "latency_ms": 557.3,
+      "input_tokens": 123,
+      "output_tokens": 13
+    },
+    "concise": {
+      "text": "Or can the style itself be registered as a patent?",
+      "latency_ms": 405.1,
+      "input_tokens": 205,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Or can the style itself be patented?",
+      "latency_ms": 471.5,
+      "input_tokens": 129,
+      "output_tokens": 8
+    }
+  },
+  "或者注册成一个什么东西可以进行保护吗？": {
+    "faithful": {
+      "text": "Or can it be registered as something that can be protected?",
+      "latency_ms": 470.8,
+      "input_tokens": 119,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "Or could it be registered as something to get protection?",
+      "latency_ms": 375.5,
+      "input_tokens": 200,
+      "output_tokens": 11
+    },
+    "compressed": {
+      "text": "Or could it be registered as something for protection?",
+      "latency_ms": 398.8,
+      "input_tokens": 125,
+      "output_tokens": 10
+    }
+  },
+  "这也不行对吧？": {
+    "faithful": {
+      "text": "That doesn't work either, right?",
+      "latency_ms": 346.1,
+      "input_tokens": 114,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "That's not okay either, right?",
+      "latency_ms": 508.1,
+      "input_tokens": 192,
+      "output_tokens": 8
+    },
+    "compressed": {
+      "text": "That's not okay either, right?",
+      "latency_ms": 396.9,
+      "input_tokens": 118,
+      "output_tokens": 8
+    }
+  },
+  "大家也是说诶，": {
+    "faithful": {
+      "text": "Everyone's also saying, hey,",
+      "latency_ms": 436.2,
+      "input_tokens": 117,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Everyone's also saying, hey,",
+      "latency_ms": 414.3,
+      "input_tokens": 195,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "Everyone's saying, hey,",
+      "latency_ms": 395.6,
+      "input_tokens": 118,
+      "output_tokens": 6
+    }
+  },
+  "你画的像啊，这个叫做啊宫崎骏啊，": {
+    "faithful": {
+      "text": "You draw it just like it—this is called, ah, Miyazaki, ah,",
+      "latency_ms": 453.7,
+      "input_tokens": 126,
+      "output_tokens": 18
+    },
+    "concise": {
+      "text": "Your drawing looks like Miyazaki's style.",
+      "latency_ms": 417.6,
+      "input_tokens": 203,
+      "output_tokens": 9
+    },
+    "compressed": {
+      "text": "Your drawing looks like Miyazaki's style.",
+      "latency_ms": 385.8,
+      "input_tokens": 128,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "What you drew looks like—this is called, ah, Miyazaki, ah,",
+      "latency_ms": 476.0,
+      "input_tokens": 163,
+      "output_tokens": 17
+    }
+  },
+  "那你只能说是这个什么呢？": {
+    "faithful": {
+      "text": "Then what can you only call this?",
+      "latency_ms": 486.7,
+      "input_tokens": 125,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "So what can you call it?",
+      "latency_ms": 354.5,
+      "input_tokens": 193,
+      "output_tokens": 7
+    },
+    "compressed": {
+      "text": "So what do you call it?",
+      "latency_ms": 397.3,
+      "input_tokens": 119,
+      "output_tokens": 7
+    }
+  },
+  "啊，你这个向宫崎骏老爷子致敬了，对吧？": {
+    "faithful": {
+      "text": "Ah, this is a tribute to old man Miyazaki, right?",
+      "latency_ms": 621.6,
+      "input_tokens": 131,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "So you're paying tribute to old man Miyazaki, right?",
+      "latency_ms": 451.6,
+      "input_tokens": 202,
+      "output_tokens": 13
+    },
+    "compressed": {
+      "text": "Paying tribute to Miyazaki, right?",
+      "latency_ms": 515.5,
+      "input_tokens": 132,
+      "output_tokens": 9
+    },
+    "sidecar": {
+      "text": "Ah, this is a tribute to the great Miyazaki, right?",
+      "latency_ms": 353.6,
+      "input_tokens": 166,
+      "output_tokens": 14
+    }
+  },
+  "他也不会说你这就是一个啊叫做啊抄袭对吧？": {
+    "faithful": {
+      "text": "He wouldn't say that this is, you know, plagiarism, right?",
+      "latency_ms": 467.7,
+      "input_tokens": 132,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "He wouldn't call it plagiarism either, right?",
+      "latency_ms": 519.8,
+      "input_tokens": 200,
+      "output_tokens": 10
+    },
+    "compressed": {
+      "text": "He wouldn't call it plagiarism, right?",
+      "latency_ms": 440.9,
+      "input_tokens": 127,
+      "output_tokens": 9
+    }
+  },
+  "但是我也知道，呃。": {
+    "faithful": {
+      "text": "But I also know, um.",
+      "latency_ms": 388.7,
+      "input_tokens": 118,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "But I also know, uh.",
+      "latency_ms": 769.7,
+      "input_tokens": 179,
+      "output_tokens": 7
+    }
+  },
+  "嗯，我觉得广义上的关你我们可以嗯就是呃去说很多方面，": {
+    "faithful": {
+      "text": "Um, I think in a broad sense, as for \"guan ni,\" we can, um, well, talk about it from many aspects.",
+      "latency_ms": 581.0,
+      "input_tokens": 136,
+      "output_tokens": 29
+    }
+  },
+  "但是呢，确实提到团队的关你，": {
+    "faithful": {
+      "text": "But when it really comes to team management,",
+      "latency_ms": 415.8,
+      "input_tokens": 126,
+      "output_tokens": 9
+    },
+    "concise": {
+      "text": "But when it comes to the team—",
+      "latency_ms": 458.2,
+      "input_tokens": 206,
+      "output_tokens": 8
+    }
+  },
+  "又也得不提那个广义上的管理，": {
+    "faithful": {
+      "text": "And we also have to mention management in a broad sense,",
+      "latency_ms": 393.6,
+      "input_tokens": 124,
+      "output_tokens": 12
+    },
+    "concise": {
+      "text": "And we also have to mention management in the broad sense.",
+      "latency_ms": 492.3,
+      "input_tokens": 205,
+      "output_tokens": 12
+    }
+  },
+  "呃，就我们作为整个呃呃呃部门来说，整个大的团对来说，": {
+    "faithful": {
+      "text": "Uh, as for us as an entire, uh, department, and for the whole larger team,",
+      "latency_ms": 473.8,
+      "input_tokens": 128,
+      "output_tokens": 20
+    },
+    "concise": {
+      "text": "As a department, as a whole big team,",
+      "latency_ms": 468.0,
+      "input_tokens": 211,
+      "output_tokens": 10
+    }
+  },
+  "那要做的那些在什么时候要做到什么样的借过，": {
+    "faithful": {
+      "text": "So for the things that need to be done, when do they need to be done, and what kind of results should be achieved?",
+      "latency_ms": 561.7,
+      "input_tokens": 130,
+      "output_tokens": 27
+    },
+    "concise": {
+      "text": "So what needs to be done, and by when, and to what standard?",
+      "latency_ms": 468.1,
+      "input_tokens": 203,
+      "output_tokens": 16
+    }
+  },
+  "所以做好一个哪些事情也做的一个战略是很重要的，": {
+    "faithful": {
+      "text": "So it's very important to have a good strategy for which things to do,",
+      "latency_ms": 448.2,
+      "input_tokens": 126,
+      "output_tokens": 16
+    }
+  },
+  "甚至它有说，呃，自上到下的呃比如说呃战略啊，": {
+    "faithful": {
+      "text": "It even says, uh, top-down, uh, for example, uh, strategy,",
+      "latency_ms": 462.1,
+      "input_tokens": 130,
+      "output_tokens": 18
+    }
+  },
+  "关你者会觉得，": {
+    "faithful": {
+      "text": "The stakeholders will feel that,",
+      "latency_ms": 530.4,
+      "input_tokens": 123,
+      "output_tokens": 6
+    },
+    "concise": {
+      "text": "Those involved would feel that",
+      "latency_ms": 510.8,
+      "input_tokens": 201,
+      "output_tokens": 5
+    }
+  },
+  "哎呀，团对内部能管，": {
+    "faithful": {
+      "text": "Oh, they can manage within their own team,",
+      "latency_ms": 403.9,
+      "input_tokens": 126,
+      "output_tokens": 10
+    },
+    "concise": {
+      "text": "Managing within a team is doable,",
+      "latency_ms": 445.9,
+      "input_tokens": 204,
+      "output_tokens": 8
+    }
+  },
+  "呃或者是战略的关你。": {
+    "faithful": {
+      "text": "Uh, or the strategic alignment.",
+      "latency_ms": 416.2,
+      "input_tokens": 117,
+      "output_tokens": 7
+    },
+    "concise": {
+      "text": "Or strategic alignment.",
+      "latency_ms": 652.3,
+      "input_tokens": 201,
+      "output_tokens": 4
+    }
+  },
+  "他也属于，呃，我们可以直接掌控的人。": {
+    "faithful": {
+      "text": "He also falls under, uh, the people we can directly control.",
+      "latency_ms": 999.1,
+      "input_tokens": 115,
+      "output_tokens": 14
+    },
+    "concise": {
+      "text": "He's also someone we can directly control.",
+      "latency_ms": 421.7,
+      "input_tokens": 197,
+      "output_tokens": 9
+    }
+  },
+  "太也近人情。": {
+    "faithful": {
+      "text": "Too, uh, too lenient.",
+      "latency_ms": 631.5,
+      "input_tokens": 137,
+      "output_tokens": 8
+    },
+    "concise": {
+      "text": "Too lenient.",
+      "latency_ms": 601.9,
+      "input_tokens": 212,
+      "output_tokens": 4
+    }
+  },
+  "我觉得在一个团队关你者的一个呃表现出来的，": {
+    "faithful": {
+      "text": "I think that in a team, what a manager, uh, demonstrates—",
+      "latency_ms": 598.6,
+      "input_tokens": 137,
+      "output_tokens": 15
+    },
+    "concise": {
+      "text": "I think what a team manager shows—",
+      "latency_ms": 445.0,
+      "input_tokens": 210,
+      "output_tokens": 8
+    }
+  },
+  "嗯。这个规则的优化目标应该是你自己又舒服，且团对也舒服，": {
+    "faithful": {
+      "text": "Mm. The goal of optimizing these rules should be that you yourself are comfortable, and the team is comfortable too.",
+      "latency_ms": 576.2,
+      "input_tokens": 127,
+      "output_tokens": 23
+    }
+  },
+  "且你能让自己和团对一起呃在这个规则下最大化团队的综合输出能力。": {
+    "faithful": {
+      "text": "And you can enable yourself and the team, together, under these rules, to maximize the team's overall output capacity.",
+      "latency_ms": 585.7,
+      "input_tokens": 125,
+      "output_tokens": 24
+    }
+  },
+  "啊， AIGC生成的东西到底有有侵犯版权，": {
+    "faithful": {
+      "text": "Ah, does content generated by AIGC actually infringe copyright?",
+      "latency_ms": 564.7,
+      "input_tokens": 95,
+      "output_tokens": 14
+    }
+  },
+  "是为了保护专利发明人啊，": {
+    "faithful": {
+      "text": "It's to protect the patent inventors.",
+      "latency_ms": 323.9,
+      "input_tokens": 118,
+      "output_tokens": 8
+    }
+  },
+  "是这样儿啊。": {
+    "faithful": {
+      "text": "That's right.",
+      "latency_ms": 458.6,
+      "input_tokens": 115,
+      "output_tokens": 4
+    }
+  },
+  "让大家要重复造轮子，对吧？": {
+    "faithful": {
+      "text": "It makes everyone reinvent the wheel, right?",
+      "latency_ms": 383.6,
+      "input_tokens": 122,
+      "output_tokens": 9
+    }
+  }
+}

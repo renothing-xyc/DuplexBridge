@@ -1,0 +1,29 @@
+# Python / Packaging
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Large raw audio, TTS caches & intermediate blind-test artifacts
+results/tts_cache/
+results/blind_test/
+results/showcase/
+results/colab_gpu/*.wav
+data/realsi/*.wav
+results/llm_cache.json
+results/real_framework_traces.jsonl
+results/missing_compressed.json
+results/judge_input_30.json
+results/subagent_judge_30.json
+results/validation_report.md
+results/metrics.json
+
+# Local environment / credentials
+.env
+*.key
+.codex/
